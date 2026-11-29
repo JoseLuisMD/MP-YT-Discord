@@ -45,8 +45,8 @@
     "xseed": 0
   },
   "nivel_3": {
-    "games": 35,
-    "gaming": 14,
+    "games": 36,
+    "gaming": 15,
     "indie": 11,
     "juegos": 42,
     "nintendo": 17,
@@ -54,7 +54,7 @@
     "retro": 7,
     "steam": 29,
     "videogames": 2,
-    "videojuegos": 34,
-    "xbox": 31
+    "videojuegos": 35,
+    "xbox": 32
   }
 }
