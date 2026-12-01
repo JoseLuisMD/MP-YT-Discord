@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "GOG celebra el Black Friday regalando un RPG de supervivencia y zombis que puedes conseguir gratis y para siempre",
-    "resumen": "GOG regala Dead Age 2 para PC por el Black Friday. Los jugadores pueden reclamar este RPG de supervivencia y zombis gratis hasta el 30 de noviembre.",
-    "enlace": "https://www.3djuegos.com/juegos/dead-age/noticias/gog-celebra-black-friday-regalando-rpg-supervivencia-zombis-que-puedes-conseguir-gratis-para-siempre",
-    "fecha": "2026-11-29T02:31:32+00:00"
-  },
-  {
     "titulo": "Análisis de Pulse, el nuevo auricular oficial de PS5 por menos de 100 euros con PS Link, Bluetooth y la tecnología de sonido de los Pulse Elite",
     "resumen": "Sony lanza los nuevos auriculares oficiales PlayStation Pulse para PS5 por 99 euros, ofreciendo compatibilidad con PS Link y Bluetooth en su tercera generación de cascos.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/analisis-pulse-nuevo-auricular-oficial-ps5-por-menos-100-euros-con-ps-link-bluetooth-tecnologia-sonido-los-pulse-elite_7065876_0.html",
@@ -256,5 +250,11 @@
     "resumen": "NVIDIA GeForce NOW ofrece diferentes modalidades para disfrutar del juego en streaming desde múltiples dispositivos durante el Cyber Monday. El servicio se conecta con las principales bibliotecas…",
     "enlace": "https://vandal.elespanol.com/noticia/2026334005/nvidia-geforce-now-el-juego-en-la-nube-para-todo-tipo-de-jugadores-al-mejor-precio-en-el-cyber-monday/",
     "fecha": "2026-12-01T02:31:13+00:00"
+  },
+  {
+    "titulo": "La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
+    "resumen": "El masivo aumento de lanzamientos en Steam ha saturado la plataforma. Los desarrolladores denuncian esperas de hasta 45 días en Steamworks para revisiones y publicaciones.",
+    "enlace": "https://www.3djuegos.com/pc/noticias/avalancha-juegos-basura-steam-tiene-sus-primeras-consecuencias-no-nada-buenas-para-desarrolladores",
+    "fecha": "2026-12-01T03:31:15+00:00"
   }
 ]
