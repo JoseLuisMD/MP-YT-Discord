@@ -1,7 +1,7 @@
 {
   "nivel_1": {
     "bayonetta": 13,
-    "castlevania": 57,
+    "castlevania": 58,
     "diablo": 54,
     "dragon quest": 39,
     "final fantasy": 153,
@@ -13,7 +13,7 @@
     "monster hunter": 35,
     "pikmin": 15,
     "pokemon": 95,
-    "resident evil": 173,
+    "resident evil": 174,
     "silent hill": 72,
     "sonic": 43,
     "starcraft": 20,
@@ -22,7 +22,7 @@
     "xenoblade": 13,
     "yakuza": 32,
     "ys": 3,
-    "zelda": 236
+    "zelda": 237
   },
   "nivel_2": {
     "bandai namco": 13,
