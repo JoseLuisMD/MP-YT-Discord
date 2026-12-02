@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "GTA 6 está haciendo daño a las ventas de otros videojuegos, pero hay tres títulos que se han beneficiando de su éxito",
-    "resumen": "Un análisis de ventas en PS Store muestra una caída general en los ingresos de varios juegos AAA tras el lanzamiento de Grand Theft Auto VI, afectando de forma desigual a los títulos.",
-    "enlace": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-esta-haciendo-dano-a-ventas-otros-videojuegos-hay-tres-titulos-que-se-estan-beneficiando-su-exito",
-    "fecha": "2026-11-30T08:31:14+00:00"
-  },
-  {
     "titulo": "Todos los GOTY de la historia de The Game Awards: Los ganadores del Juego del Año desde 2014",
     "resumen": "Repaso de todos los juegos galardonados con el premio GOTY en The Game Awards desde su creación en 2014 hasta la actualidad, incluyendo el histórico de ganadores.",
     "enlace": "https://vandal.elespanol.com/noticia/1350776379/cuales-son-los-videojuegos-que-han-ganado-el-goty-hasta-la-fecha-en-los-premios-the-game-awards/",
@@ -250,5 +244,11 @@
     "resumen": "Lucis consolida la fórmula metroidvania de Aeternum Game Studios con una mayor apuesta por la exploración, un diseño elaborado y un renovado apartado visual.",
     "enlace": "https://www.3djuegos.com/juegos/aeterna-lucis/noticias/mundo-donde-compites-silksong-este-nuevo-metroidvania-demuestra-que-espana-no-falta-talento",
     "fecha": "2026-12-02T08:31:16+00:00"
+  },
+  {
+    "titulo": "Pokémon Pokopia adelanta la llegada de un misterioso Pokémon en una curiosa retransmisión especial en directo",
+    "resumen": "Una retransmisión especial de Pokémon Pokopia adelanta la llegada de un nuevo Pokémon en su próxima expansión, que se lanzará el 9 de diciembre.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026336006/pokemon-pokopia-adelanta-la-llegada-de-un-misterioso-pokemon-en-una-curiosa-retransmision-especial-en-directo/",
+    "fecha": "2026-12-02T09:31:21+00:00"
   }
 ]
