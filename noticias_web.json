@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "El nuevo número de la revista PC Gamer ya está a la venta",
+    "resumen": "El nuevo número de la revista PC Gamer celebra el 25 aniversario de RuneScape e incluye los premios a los mejores juegos del año y avances de Warhammer 40,000: Dawn of War IV y Tropico 7.",
+    "enlace": "https://www.pcgamer.com/games/pc-gamer-magazines-new-issue-is-on-sale-now-runescape-coming-with-a-huge-a1-poster-and-a-glossy-2027-calendar/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/8Ph8vSnnmpCvJdaauc7aB9-1920-80.jpg",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-03T10:31:27+00:00"
+  },
+  {
     "titulo": "¿Qué opina la prensa de Dawn of War IV? Esta es la nota en Metacritic del nuevo Warhammer 40K comparada con la saga",
     "resumen": "Warhammer 40,000: Dawn of War IV se lanza en PC con una nota media de 84 en Metacritic, marcando un notable regreso a las raíces de la saga de estrategia.",
     "enlace": "https://vandal.elespanol.com/noticia/2026337006/que-opina-la-prensa-de-dawn-of-war-iv-esta-es-la-nota-en-metacritic-del-nuevo-warhammer-40k-comparada-con-la-saga/",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-02T01:31:18+00:00"
-  },
-  {
-    "titulo": "Historias de leyenda introduce un modo roguelike en World of Warcraft y llega muy pronto al MMO",
-    "resumen": "Blizzard añade a World of Warcraft el nuevo modo Historias de leyenda, una experiencia roguelike JcE que llegará el 2 de diciembre con el parche 12.1.7.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026335014/historias-de-leyenda-introduce-un-modo-roguelike-en-world-of-warcraft-y-llega-muy-pronto-al-mmo/",
-    "imagen": "https://media.vandal.net/m/12-2026/1/202612110571910_1.jpg",
-    "fuente": "Vandal",
-    "idioma": "es",
-    "fecha": "2026-12-02T00:31:19+00:00"
   }
 ]
