@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "NVIDIA GeForce NOW, el juego en la nube para todo tipo de jugadores, al mejor precio en el Cyber Monday",
-    "resumen": "NVIDIA GeForce NOW ofrece diferentes modalidades para disfrutar del juego en streaming desde múltiples dispositivos durante el Cyber Monday. El servicio se conecta con las principales bibliotecas…",
-    "enlace": "https://vandal.elespanol.com/noticia/2026334005/nvidia-geforce-now-el-juego-en-la-nube-para-todo-tipo-de-jugadores-al-mejor-precio-en-el-cyber-monday/",
-    "fecha": "2026-12-01T02:31:13+00:00"
-  },
-  {
     "titulo": "La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
     "resumen": "El masivo aumento de lanzamientos en Steam ha saturado la plataforma. Los desarrolladores denuncian esperas de hasta 45 días en Steamworks para revisiones y publicaciones.",
     "enlace": "https://www.3djuegos.com/pc/noticias/avalancha-juegos-basura-steam-tiene-sus-primeras-consecuencias-no-nada-buenas-para-desarrolladores",
@@ -250,5 +244,11 @@
     "resumen": "Square Enix permite visitar centros de datos entre América y Europa en Final Fantasy 14 para aliviar la congestión ante el lanzamiento de Evercold. La iniciativa fomenta el intercambio cultural…",
     "enlace": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
     "fecha": "2026-12-03T02:31:13+00:00"
+  },
+  {
+    "titulo": "Los dueños de Dungeons & Dragons presentan una gran demanda y exigen 28 millones de dólares para defender Magic",
+    "resumen": "Wizards of the Coast ha demandado a PrintMTG Enterprises por infracción de copyright y fraude, exigiendo 28 millones de dólares en daños por la distribución de cartas.",
+    "enlace": "https://www.3djuegos.com/fenomeno-fan/noticias/duenos-dungeons-dragons-presentan-gran-demanda-exigen-28-millones-dolares-para-defender-magic",
+    "fecha": "2026-12-03T03:31:15+00:00"
   }
 ]
