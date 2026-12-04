@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Diciembre destaca por las grandes actualizaciones para juegos de PC existentes",
-    "resumen": "A pesar de la escasez de nuevos lanzamientos este diciembre, juegos como Hollow Knight: Silksong, Subnautica 2 y Path of Exile 2 reciben importantes actualizaciones.",
-    "enlace": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
-    "fecha": "2026-12-02T03:31:16+00:00"
-  },
-  {
     "titulo": "PlayStation presenta un nuevo anuncio dedicado a juegos de PS5 en colaboración con Doja Cat",
     "resumen": "Sony ha estrenado un nuevo anuncio de PlayStation en colaboración con la artista Doja Cat. El vídeo promocional muestra diversos juegos ya disponibles y futuros lanzamientos para PS5.",
     "enlace": "https://vandal.elespanol.com/noticia/2026335032/playstation-presenta-un-nuevo-anuncio-dedicado-a-juegos-de-ps5-en-colaboracion-con-doja-cat/",
@@ -256,5 +250,11 @@
     "resumen": "Nightdive Studios lanzará en 2027 Alien Trilogy: Definitive Edition para consolas y PC. Esta remasterización del clásico de 1996 incluirá mejoras gráficas, de interfaz y de jugabilidad.",
     "enlace": "https://www.3djuegos.com/juegos/alien-trilogy-definitive-edition/noticias/antes-alien-isolation-pasabamos-miedo-xenomorfos-ahora-regresa-remasterizado-clasico-alien-que-muchos-jugaron-ps1",
     "fecha": "2026-12-04T03:31:29+00:00"
+  },
+  {
+    "titulo": "El JRPG Fate/Extra regresa con un remake para PC y un nuevo sistema de combate",
+    "resumen": "El JRPG Fate/Extra de 2010 regresa con un remake para PC llamado Fate/Extra Record, que incluye un nuevo sistema de combate basado en la construcción de mazos. Habrá una demo disponible el 18 de…",
+    "enlace": "https://www.pcgamer.com/games/rpg/once-imprisoned-on-the-psp-2010-jrpg-fate-extra-is-now-escaping-to-pc-with-a-cool-new-deckbuilder-combat-system/",
+    "fecha": "2026-12-04T04:31:20+00:00"
   }
 ]
