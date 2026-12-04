@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "PlayStation presenta un nuevo anuncio dedicado a juegos de PS5 en colaboración con Doja Cat",
-    "resumen": "Sony ha estrenado un nuevo anuncio de PlayStation en colaboración con la artista Doja Cat. El vídeo promocional muestra diversos juegos ya disponibles y futuros lanzamientos para PS5.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026335032/playstation-presenta-un-nuevo-anuncio-dedicado-a-juegos-de-ps5-en-colaboracion-con-doja-cat/",
-    "fecha": "2026-12-02T04:31:16+00:00"
-  },
-  {
     "titulo": "Así es Roombattle, el divertido juego español de Nintendo Switch perfecto para las reuniones de estas Navidades",
     "resumen": "El videojuego multijugador Roombattle, desarrollado por el estudio Dust Games, se lanzará el 3 de diciembre en Nintendo Switch por 7,50 euros con un descuento inicial del 25 %.",
     "enlace": "https://vandal.elespanol.com/noticia/2026335029/asi-es-roombattle-el-divertido-juego-espanol-de-nintendo-switch-perfecto-para-las-reuniones-de-estas-navidades/",
@@ -256,5 +250,11 @@
     "resumen": "El JRPG Fate/Extra de 2010 regresa con un remake para PC llamado Fate/Extra Record, que incluye un nuevo sistema de combate basado en la construcción de mazos. Habrá una demo disponible el 18 de…",
     "enlace": "https://www.pcgamer.com/games/rpg/once-imprisoned-on-the-psp-2010-jrpg-fate-extra-is-now-escaping-to-pc-with-a-cool-new-deckbuilder-combat-system/",
     "fecha": "2026-12-04T04:31:20+00:00"
+  },
+  {
+    "titulo": "Elta: Defy all Gods combina exploración y combates estilo Banjo-Kazooie",
+    "resumen": "Elta: Defy All Gods es un juego de acción y exploración MetroidVania con un sistema de combate de artes marciales y un acompañante dragón. Ya hay una demo disponible.",
+    "enlace": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
+    "fecha": "2026-12-04T05:33:27+00:00"
   }
 ]
