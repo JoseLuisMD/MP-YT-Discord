@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Los dueños de Dungeons & Dragons presentan una gran demanda y exigen 28 millones de dólares para defender Magic",
-    "resumen": "Wizards of the Coast ha demandado a PrintMTG Enterprises por infracción de copyright y fraude, exigiendo 28 millones de dólares en daños por la distribución de cartas.",
-    "enlace": "https://www.3djuegos.com/fenomeno-fan/noticias/duenos-dungeons-dragons-presentan-gran-demanda-exigen-28-millones-dolares-para-defender-magic",
-    "fecha": "2026-12-03T03:31:15+00:00"
-  },
-  {
     "titulo": "Lanzamientos de juegos acogedores en diciembre y nuevos DLCs",
     "resumen": "Diciembre presenta pocos lanzamientos de juegos acogedores y varios DLCs, lo que permite ponerse al día con títulos anteriores.",
     "enlace": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
@@ -250,5 +244,11 @@
     "resumen": "Fabricar cartuchos convencionales de 64 GB para Nintendo Switch 2 cuesta entre 17 y 20 dólares. Este elevado precio motiva la apuesta de la compañía por las tarjetas llave.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/elevado-coste-los-cartuchos-nintendo-switch-2-explicaria-por-que-nintendo-trata-imponer-uso-tarjetas-llave_7069945_0.html",
     "fecha": "2026-12-05T03:31:26+00:00"
+  },
+  {
+    "titulo": "Ya es alarmante que Steam haya recibido 5.467 juegos sólo en noviembre de 2026, pero hay otro dato que desvela una realidad más preocupante en PC",
+    "resumen": "Steam recibió 5.467 juegos en noviembre de 2026, impulsados por la IA generativa. Según Alinea Analytics, la gran mayoría apenas alcanza diez usuarios concurrentes, evidenciando una crisis de…",
+    "enlace": "https://www.3djuegos.com/pc/noticias/alarmante-que-steam-haya-recibido-5-467-juegos-solo-noviembre-2026-hay-otro-dato-que-desvela-realidad-preocupante-pc",
+    "fecha": "2026-12-05T04:32:08+00:00"
   }
 ]
