@@ -5,11 +5,17 @@ Para una web con un formato especial, se escribe su extractor aquí y se asigna 
 """
 import html
 import re
+import time
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 import requests
 
 USER_AGENT = "Mozilla/5.0 (compatible; MundosPixeladosBot/1.0)"
+
+# imagen_og: algunas webs (p. ej. GenerationAmiga) a veces tardan en responder. Si la página no contesta a tiempo,
+# falla la conexión o da un error del servidor (5xx), se reintenta antes de dejar la noticia sin imagen.
+INTENTOS_OG = 3
+PAUSA_OG = 10      # segundos entre intentos
 
 
 def _html_de(e):
@@ -64,11 +70,28 @@ def imagen_gameinformer(e):
     return re.sub(r"(\.(?:jpe?g|png))\.webp$", r"\1", re.sub(r"/files/styles/[^/]+/public/", "/files/", url))
 
 
+def _pedir_pagina(enlace):
+    """Descarga la página, con reintentos si no responde a tiempo, falla la conexión o da un 5xx (ver INTENTOS_OG).
+    Un 4xx (p. ej. 404) no se reintenta: volver a pedirla no lo arreglaría."""
+    for intento in range(1, INTENTOS_OG + 1):
+        try:
+            r = requests.get(enlace, headers={"User-Agent": USER_AGENT}, timeout=15)
+            if r.status_code < 500:
+                r.raise_for_status()
+                return r
+            error = requests.HTTPError(str(r.status_code), response=r)
+        except (requests.ConnectionError, requests.Timeout) as ex:
+            error = ex
+        if intento == INTENTOS_OG:
+            raise error
+        print(f"La página no respondió bien ({enlace}): {error}. Reintento {intento + 1} de {INTENTOS_OG}")
+        time.sleep(PAUSA_OG)
+
+
 def imagen_og(enlace):
     """Último recurso: la imagen que la propia web declara para compartir (og:image)."""
     try:
-        r = requests.get(enlace, headers={"User-Agent": USER_AGENT}, timeout=15)
-        r.raise_for_status()
+        r = _pedir_pagina(enlace)
         cabecera = r.text[:200_000]
         for patron in (
             r'<meta[^>]+property=["\']og:image["\'][^>]*content=["\']([^"\']+)',

@@ -73,3 +73,43 @@ def test_og_image_en_sus_variantes(monkeypatch):
 def test_og_image_si_la_pagina_falla_devuelve_none(monkeypatch):
     _paginas(monkeypatch, {})
     assert imagen_og("https://w/no-existe") is None
+
+
+def _respuestas_en_orden(monkeypatch, respuestas):
+    """requests.get devuelve (o lanza) cada elemento de `respuestas` por orden; devuelve la lista de URLs pedidas."""
+    pedidas = []
+    pendientes = iter(respuestas)
+
+    def falso(url, **kw):
+        pedidas.append(url)
+        r = next(pendientes)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    monkeypatch.setattr(requests, "get", falso)
+    monkeypatch.setattr(imagenes, "PAUSA_OG", 0)
+    return pedidas
+
+
+def test_og_image_reintenta_si_la_pagina_tarda(monkeypatch):
+    """GenerationAmiga no trae imagen en el feed y a veces tarda en responder: sin reintento, la noticia se quedaba
+    sin imagen (pasó con «Castlevania: Harmony of Despair Resurrected», 5-dic-2026)."""
+    pedidas = _respuestas_en_orden(monkeypatch, [
+        requests.Timeout("Read timed out"),
+        Respuesta(503),
+        Respuesta(200, texto='<meta property="og:image" content="https://w/img.jpg">'),
+    ])
+    assert imagen_og("https://w/lenta") == "https://w/img.jpg"
+    assert len(pedidas) == 3
+
+
+def test_og_image_se_rinde_tras_los_intentos(monkeypatch):
+    pedidas = _respuestas_en_orden(monkeypatch, [requests.ConnectionError("caída")] * imagenes.INTENTOS_OG)
+    assert imagen_og("https://w/caida") is None
+    assert len(pedidas) == imagenes.INTENTOS_OG
+
+
+def test_og_image_no_reintenta_un_404(monkeypatch):
+    pedidas = _respuestas_en_orden(monkeypatch, [Respuesta(404)])
+    assert imagen_og("https://w/no-existe") is None
+    assert len(pedidas) == 1
