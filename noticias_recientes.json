@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Uno de los mejores juegos del año se actualiza gratis con contenido para más de 100 horas. El padre de The Binding of Isaac nos da un regalo de Navidad",
-    "resumen": "Mewgenics recibe la actualización gratuita 1.2 en la beta de Steam, incorporando el modo Butch Jobs con más de 40 objetos y un enfoque directo en los combates.",
-    "enlace": "https://www.3djuegos.com/juegos/mewgenics/noticias/uno-mejores-juegos-ano-se-actualiza-gratis-contenido-para-100-horas-padre-the-binding-of-isaac-nos-da-regalo-navidad",
-    "fecha": "2026-12-03T13:31:19+00:00"
-  },
-  {
     "titulo": "El productor de Resident Evil Requiem tranquiliza a los fans por el esperado DLC de historia: ''el desarrollo avanza sin problemas''",
     "resumen": "El productor de Resident Evil Requiem, Masato Kumazawa, afirma que el desarrollo del esperado DLC de historia avanza sin problemas tras los rumores de retraso.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/productor-resident-evil-requiem-tranquiliza-los-fans-por-esperado-dlc-historia-desarrollo-avanza-sin-problemas_7069309_0.html",
@@ -250,5 +244,11 @@
     "resumen": "Castlevania: Harmony of Despair Resurrected incorpora nuevos personajes, armas y un modo cooperativo en línea, ampliando esta clásica entrega de Konami.",
     "enlace": "https://www.generationamiga.com/2026/12/05/castlevania-harmony-of-despair-resurrected-adds-new-characters-weapons-and-online-co-op/",
     "fecha": "2026-12-05T13:31:49+00:00"
+  },
+  {
+    "titulo": "Nightdive Studios quiso integrar el mod de Thief en su remasterización",
+    "resumen": "Nightdive Studios planeó incluir el ambicioso mod The Black Parade en la remasterización de Thief, pero lo descartó por posibles problemas de copyright con Silent Hill.",
+    "enlace": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+    "fecha": "2026-12-05T14:31:20+00:00"
   }
 ]
