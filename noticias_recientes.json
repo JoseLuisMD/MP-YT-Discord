@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Antes de Alien: Isolation ya pasábamos miedo con los xenomorfos. Ahora regresa remasterizado el clásico de Alien que muchos jugaron en PS1",
-    "resumen": "Nightdive Studios lanzará en 2027 Alien Trilogy: Definitive Edition para consolas y PC. Esta remasterización del clásico de 1996 incluirá mejoras gráficas, de interfaz y de jugabilidad.",
-    "enlace": "https://www.3djuegos.com/juegos/alien-trilogy-definitive-edition/noticias/antes-alien-isolation-pasabamos-miedo-xenomorfos-ahora-regresa-remasterizado-clasico-alien-que-muchos-jugaron-ps1",
-    "fecha": "2026-12-04T03:31:29+00:00"
-  },
-  {
     "titulo": "El JRPG Fate/Extra regresa con un remake para PC y un nuevo sistema de combate",
     "resumen": "El JRPG Fate/Extra de 2010 regresa con un remake para PC llamado Fate/Extra Record, que incluye un nuevo sistema de combate basado en la construcción de mazos. Habrá una demo disponible el 18 de…",
     "enlace": "https://www.pcgamer.com/games/rpg/once-imprisoned-on-the-psp-2010-jrpg-fate-extra-is-now-escaping-to-pc-with-a-cool-new-deckbuilder-combat-system/",
@@ -250,5 +244,11 @@
     "resumen": "Un aficionado ha conseguido recuperar el código completo del juego para móviles Kingdom Hearts Coded, considerado lost media tras su cierre en Japón en 2010.",
     "enlace": "https://vandal.elespanol.com/noticia/2026339005/recuperan-un-kingdom-hearts-que-se-creia-perdido-y-lo-salvan-de-la-desaparicion-total/",
     "fecha": "2026-12-06T03:31:14+00:00"
+  },
+  {
+    "titulo": "Power Rangers: Battle for the Grid se retira de Steam y cierra sus servidores online",
+    "resumen": "El juego de lucha Power Rangers: Battle for the Grid será retirado de las tiendas digitales y cerrará sus servidores online a finales de este mes. Los modos offline seguirán disponibles.",
+    "enlace": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+    "fecha": "2026-12-06T04:31:10+00:00"
   }
 ]
