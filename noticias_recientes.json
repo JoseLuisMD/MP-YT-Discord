@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La música de The Legend of Zelda es la historia de una canción inspirada en el bolero español y un tema compuesto en una noche",
-    "resumen": "El tema principal de The Legend of Zelda casi se basa en una obra de 1928, pero un error de Nintendo con las fechas lo impidió.",
-    "enlace": "https://www.vidaextra.com/aventura-plataformas/musica-the-legend-of-zelda-historia-cancion-inspirada-bolero-espanol-tema-compuesto-noche",
-    "fecha": "2026-12-05T16:31:18+00:00"
-  },
-  {
     "titulo": "El Diablo original recibe una impresionante remodelación en 3D con los gráficos de Diablo II: Resurrected",
     "resumen": "Un desarrollador independiente ha aplicado los gráficos de Diablo II: Resurrected al primer juego de la saga de Blizzard, recreándolo en tres dimensiones.",
     "enlace": "https://www.generationamiga.com/2026/12/05/the-original-diablo-gets-a-stunning-3d-makeover-with-diablo-ii-resurrected-graphics/",
@@ -256,5 +250,11 @@
     "resumen": "Antiguos desarrolladores de Id Software, incluido John Romero, admiten que la narrativa de los juegos modernos de Doom resulta difícil de comprender y seguir.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/historia-los-doom-modernos-es-dificil-seguir-para-los-exdesarrolladores-id-software-incluyendo-legendario-john-romero_7070579_0.html",
     "fecha": "2026-12-07T16:31:15+00:00"
+  },
+  {
+    "titulo": "No habrá BlizzCon en 2027, pero sí un Showcase: Blizzard anuncia cuándo podremos saber más de sus nuevos proyectos",
+    "resumen": "Blizzard ha confirmado que no celebrará la BlizzCon en 2027, retrasando su regreso a noviembre de 2028. No obstante, la compañía emitirá un Blizzard Showcase en la primera mitad de 2027.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026341024/no-habra-blizzcon-en-2027-pero-si-un-showcase-blizzard-anuncia-cuando-podremos-saber-mas-de-sus-nuevos-proyectos/",
+    "fecha": "2026-12-07T18:31:22+00:00"
   }
 ]
