@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Andrew Hulshult, compositor de Doom y Dusk, acumula casi 5.000 horas en Hunt: Showdown",
+    "resumen": "El compositor Andrew Hulshult repasa su trayectoria musical en el género FPS, desde sus inicios con Doom hasta sus recientes trabajos en Doom Eternal y las bandas sonoras de juegos retro.",
+    "enlace": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-07T03:31:13+00:00"
+  },
+  {
     "titulo": "Más de 9.000 juegos nuevos de Steam ni siquiera superaron los 10 jugadores simultáneos en noviembre",
     "resumen": "En noviembre, más de 9.000 lanzamientos en Steam no alcanzaron los diez jugadores simultáneos. El 83% de las novedades de la plataforma fueron ignoradas por los usuarios.",
     "enlace": "https://www.vidaextra.com/pc/9-000-juegos-nuevos-steam-siquiera-superaron-10-jugadores-simultaneos-noviembre",
@@ -259,14 +268,5 @@
     "fuente": "GenerationAmiga",
     "idioma": "en",
     "fecha": "2026-12-05T18:31:25+00:00"
-  },
-  {
-    "titulo": "La música de The Legend of Zelda es la historia de una canción inspirada en el bolero español y un tema compuesto en una noche",
-    "resumen": "El tema principal de The Legend of Zelda casi se basa en una obra de 1928, pero un error de Nintendo con las fechas lo impidió.",
-    "enlace": "https://www.vidaextra.com/aventura-plataformas/musica-the-legend-of-zelda-historia-cancion-inspirada-bolero-espanol-tema-compuesto-noche",
-    "imagen": "https://i.blogs.es/f3c26d/zelda/1024_2000.jpeg",
-    "fuente": "VidaExtra",
-    "idioma": "es",
-    "fecha": "2026-12-05T16:31:18+00:00"
   }
 ]
