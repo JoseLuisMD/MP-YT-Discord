@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "World of Warcraft tiene talentos eliminados accesibles mediante comandos",
+    "resumen": "Un creador de contenido descubre que World of Warcraft contiene talentos supuestamente eliminados a los que se puede acceder y activar mediante comandos de API.",
+    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-07T13:31:19+00:00"
+  },
+  {
     "titulo": "Las adorables reacciones de los nuevos jugadores de Zelda: Ocarina of Time ante su mayor giro argumental que se conoce desde hace 28 años",
     "resumen": "Nuevos jugadores descubren el clásico The Legend of Zelda: Ocarina of Time gracias a su lanzamiento en Nintendo Switch 2, reaccionando a su histórico giro argumental.",
     "enlace": "https://www.vidaextra.com/aventura-plataformas/adorables-reacciones-nuevos-jugadores-zelda-ocarina-of-time-su-mayor-giro-argumental-que-se-conoce-hace-28-anos",
@@ -259,14 +268,5 @@
     "fuente": "PC Gamer",
     "idioma": "en",
     "fecha": "2026-12-06T04:31:10+00:00"
-  },
-  {
-    "titulo": "Recuperan un Kingdom Hearts que se creía perdido y lo salvan de la desaparición total",
-    "resumen": "Un aficionado ha conseguido recuperar el código completo del juego para móviles Kingdom Hearts Coded, considerado lost media tras su cierre en Japón en 2010.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026339005/recuperan-un-kingdom-hearts-que-se-creia-perdido-y-lo-salvan-de-la-desaparicion-total/",
-    "imagen": "https://media.vandal.net/m/12-2026/2/20261221116755_1.jpg",
-    "fuente": "Vandal",
-    "idioma": "es",
-    "fecha": "2026-12-06T03:31:14+00:00"
   }
 ]

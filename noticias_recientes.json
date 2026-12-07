@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Los 10 grandes juegos multijugador que llegarán en 2027 a PC y consolas: supervivencia, zombis y lo nuevo de los creadores de Genshin Impact",
-    "resumen": "Repaso a diez destacados juegos multijugador previstos para PC y consolas que incluyen shooters de extracción, supervivencia, zombis y esperadas secuelas de grandes franquicias.",
-    "enlace": "https://www.hobbyconsolas.com/videojuegos/los-10-grandes-juegos-multijugador-que-llegaran-2027-pc-consolas-supervivencia-zombis-nuevo-los-creadores-genshin-impact_7066426_0.html",
-    "fecha": "2026-12-05T11:31:41+00:00"
-  },
-  {
     "titulo": "Castlevania: Harmony of Despair Resurrected añade personajes, armas y cooperativo online",
     "resumen": "Castlevania: Harmony of Despair Resurrected incorpora nuevos personajes, armas y un modo cooperativo en línea, ampliando esta clásica entrega de Konami.",
     "enlace": "https://www.generationamiga.com/2026/12/05/castlevania-harmony-of-despair-resurrected-adds-new-characters-weapons-and-online-co-op/",
@@ -256,5 +250,11 @@
     "resumen": "Nuevos jugadores descubren el clásico The Legend of Zelda: Ocarina of Time gracias a su lanzamiento en Nintendo Switch 2, reaccionando a su histórico giro argumental.",
     "enlace": "https://www.vidaextra.com/aventura-plataformas/adorables-reacciones-nuevos-jugadores-zelda-ocarina-of-time-su-mayor-giro-argumental-que-se-conoce-hace-28-anos",
     "fecha": "2026-12-07T11:31:14+00:00"
+  },
+  {
+    "titulo": "World of Warcraft tiene talentos eliminados accesibles mediante comandos",
+    "resumen": "Un creador de contenido descubre que World of Warcraft contiene talentos supuestamente eliminados a los que se puede acceder y activar mediante comandos de API.",
+    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+    "fecha": "2026-12-07T13:31:19+00:00"
   }
 ]
