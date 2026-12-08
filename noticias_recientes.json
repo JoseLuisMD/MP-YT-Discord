@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "7 juegos muy buenos de Switch y Switch 2 por 10 euros o menos, cada uno",
-    "resumen": "La Nintendo eShop ofrece siete juegos rebajados para Nintendo Switch y Switch 2 por diez euros o menos con descuentos de hasta el 90% disponibles este diciembre.",
-    "enlace": "https://www.hobbyconsolas.com/videojuegos/7-juegos-muy-buenos-switch-switch-2-por-10-euros-menos-cada-uno_7070091_0.html",
-    "fecha": "2026-12-06T00:31:15+00:00"
-  },
-  {
     "titulo": "La renovación de profesiones en WoW: Forever necesita más trabajo",
     "resumen": "La revisión de profesiones de WoW: Forever tiene buenas intenciones pero muestra carencias evidentes que requieren ajustes urgentes antes de consolidarse.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
@@ -256,5 +250,11 @@
     "resumen": "Romero Games reduce su tamaño y enfoca su próximo juego tras perder la financiación de Microsoft en 2025 y afrontar una gran ola de despidos.",
     "enlace": "https://www.3djuegos.com/pc/noticias/nuevo-juego-creador-doom-estuvo-problemas-ahora-situacion-muy-diferente-podemos-hacer-cosas-que-antes-no-podiamos",
     "fecha": "2026-12-08T00:31:13+00:00"
+  },
+  {
+    "titulo": "Overwatch tendrá una colaboración con Fallout",
+    "resumen": "Blizzard ha confirmado que Overwatch contará próximamente con una colaboración oficial con la saga Fallout.",
+    "enlace": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
+    "fecha": "2026-12-08T01:31:19+00:00"
   }
 ]
