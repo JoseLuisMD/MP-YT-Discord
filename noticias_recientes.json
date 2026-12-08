@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La renovación de profesiones en WoW: Forever necesita más trabajo",
-    "resumen": "La revisión de profesiones de WoW: Forever tiene buenas intenciones pero muestra carencias evidentes que requieren ajustes urgentes antes de consolidarse.",
-    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-    "fecha": "2026-12-06T01:31:11+00:00"
-  },
-  {
     "titulo": "Rockstar dona los archivos de desarrollo de GTA 6 a la Biblioteca Nacional de Francia, para que se conserven y estudien",
     "resumen": "Rockstar Games ha cedido parte de los archivos de desarrollo de GTA 6 a la Biblioteca Nacional de Francia para su conservación y estudio histórico.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/rockstar-dona-los-archivos-desarrollo-gta-6-biblioteca-nacional-francia-para-que-se-conserven-estudien_7070152_0.html",
@@ -256,5 +250,11 @@
     "resumen": "Blizzard ha confirmado que Overwatch contará próximamente con una colaboración oficial con la saga Fallout.",
     "enlace": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
     "fecha": "2026-12-08T01:31:19+00:00"
+  },
+  {
+    "titulo": "La próxima BlizzCon se celebrará en Anaheim en noviembre de 2028",
+    "resumen": "Blizzard Entertainment ha anunciado que la próxima BlizzCon se celebrará en el año 2028.",
+    "enlace": "https://www.eurogamer.es/la-proxima-blizzcon-se-celebrara-en-anaheim-en-noviembre-de-2028",
+    "fecha": "2026-12-08T02:31:29+00:00"
   }
 ]
