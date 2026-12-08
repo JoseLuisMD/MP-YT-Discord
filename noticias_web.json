@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Blizzard restaurará la interfaz de World of Warcraft tras un fallo",
+    "resumen": "Un error en la nueva actualización de World of Warcraft borró macros y configuraciones. Blizzard realizará un reinicio global para restaurar los datos el 10 de diciembre.",
+    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-08T13:31:24+00:00"
+  },
+  {
     "titulo": "Llevamos 17 años esperando un nuevo Left 4 Dead, pero sus padres tienen otros planes y Steam acaba de arruinarles la sorpresa",
     "resumen": "Una ficha de la beta cerrada de Back 4 Blood 2 ha aparecido en la base de datos de Steam, apuntando a un posible anuncio en los The Game Awards 2026.",
     "enlace": "https://www.3djuegos.com/juegos/back-4-blood/noticias/llevamos-17-anos-esperando-nuevo-left-4-dead-sus-padres-tienen-otros-planes-steam-acaba-arruinarles-sorpresa",
@@ -259,14 +268,5 @@
     "fuente": "Vandal",
     "idioma": "es",
     "fecha": "2026-12-07T04:31:13+00:00"
-  },
-  {
-    "titulo": "Andrew Hulshult, compositor de Doom y Dusk, acumula casi 5.000 horas en Hunt: Showdown",
-    "resumen": "El compositor Andrew Hulshult repasa su trayectoria musical en el género FPS, desde sus inicios con Doom hasta sus recientes trabajos en Doom Eternal y las bandas sonoras de juegos retro.",
-    "enlace": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png",
-    "fuente": "PC Gamer",
-    "idioma": "en",
-    "fecha": "2026-12-07T03:31:13+00:00"
   }
 ]
