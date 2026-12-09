@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "No habrá BlizzCon en 2027, pero sí un Showcase: Blizzard anuncia cuándo podremos saber más de sus nuevos proyectos",
-    "resumen": "Blizzard ha confirmado que no celebrará la BlizzCon en 2027, retrasando su regreso a noviembre de 2028. No obstante, la compañía emitirá un Blizzard Showcase en la primera mitad de 2027.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026341024/no-habra-blizzcon-en-2027-pero-si-un-showcase-blizzard-anuncia-cuando-podremos-saber-mas-de-sus-nuevos-proyectos/",
-    "fecha": "2026-12-07T18:31:22+00:00"
-  },
-  {
     "titulo": "Zelda: Ocarina of Time vuelve a superar a GTA 6 y recupera su trono como el mejor juego de Metacritic",
     "resumen": "The Legend of Zelda: Ocarina of Time recupera el primer puesto histórico en Metacritic tras superar a GTA 6. Ambos comparten una nota de 99 sobre 100, pero los decimales internos decantan la balanza.",
     "enlace": "https://vandal.elespanol.com/noticia/2026341023/zelda-ocarina-of-time-vuelve-a-superar-a-gta-6-y-recupera-su-trono-como-el-mejor-juego-de-metacritic/",
@@ -250,5 +244,11 @@
     "resumen": "El evento Day of the Devs presentó 21 videojuegos independientes próximos, incluyendo títulos como Hoot de Ustwo Games, Monster Chef y Chums.",
     "enlace": "https://gameinformer.com/day-of-the-devs/2026/12/09/every-indie-shown-at-day-of-the-devs-the-game-awards-edition-2026",
     "fecha": "2026-12-09T18:31:21+00:00"
+  },
+  {
+    "titulo": "Los 10 mejores juegos de acción para jugar ahora mismo",
+    "resumen": "Un repaso a los juegos de acción más destacados y emocionantes del momento actual. La lista incluye títulos imprescindibles como Elden Ring y prioriza la relevancia actual.",
+    "enlace": "https://gameinformer.com/2026/12/09/top-10-action-games-to-play-right-now",
+    "fecha": "2026-12-09T19:31:17+00:00"
   }
 ]
