@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Más de 9.000 juegos nuevos de Steam ni siquiera superaron los 10 jugadores simultáneos en noviembre",
-    "resumen": "En noviembre, más de 9.000 lanzamientos en Steam no alcanzaron los diez jugadores simultáneos. El 83% de las novedades de la plataforma fueron ignoradas por los usuarios.",
-    "enlace": "https://www.vidaextra.com/pc/9-000-juegos-nuevos-steam-siquiera-superaron-10-jugadores-simultaneos-noviembre",
-    "fecha": "2026-12-07T02:31:40+00:00"
-  },
-  {
     "titulo": "Andrew Hulshult, compositor de Doom y Dusk, acumula casi 5.000 horas en Hunt: Showdown",
     "resumen": "El compositor Andrew Hulshult repasa su trayectoria musical en el género FPS, desde sus inicios con Doom hasta sus recientes trabajos en Doom Eternal y las bandas sonoras de juegos retro.",
     "enlace": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
@@ -250,5 +244,11 @@
     "resumen": "CD Projekt RED estudia la compra de licencias de videojuegos existentes si encajan en su estrategia. Tras este anuncio, los aficionados han pedido que adquieran los derechos de Mass Effect.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/cd-projekt-red-tiene-interes-adquirir-licencias-ya-existentes-los-jugadores-tienen-claro-cual-debe-ser-por-favor-comprad-mass-effect_7070908_0.html",
     "fecha": "2026-12-09T02:31:17+00:00"
+  },
+  {
+    "titulo": "Blizzard lo confirma: Overwatch tendrá una inesperada colaboración con Fallout",
+    "resumen": "Blizzard ha anunciado una futura colaboración entre Overwatch y Fallout para la Temporada 6, revelada con un breve avance que muestra un Pip-Boy.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026342018/blizzard-lo-confirma-overwatch-tendra-una-inesperada-colaboracion-con-fallout/",
+    "fecha": "2026-12-09T03:31:18+00:00"
   }
 ]
