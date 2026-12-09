@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "World of Warcraft tiene talentos eliminados accesibles mediante comandos",
-    "resumen": "Un creador de contenido descubre que World of Warcraft contiene talentos supuestamente eliminados a los que se puede acceder y activar mediante comandos de API.",
-    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
-    "fecha": "2026-12-07T13:31:19+00:00"
-  },
-  {
     "titulo": "El próximo Mortal Kombat no será un reboot, pero su responsable, Ed Boon, juega al despiste sobre qué ofrecerán",
     "resumen": "Ed Boon niega que el próximo Mortal Kombat vaya a ser un reinicio y plantea varias opciones para el futuro de la saga, incluyendo continuar líneas temporales previas o un juego estilo crossover.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/proximo-mortal-kombat-no-sera-un-reboot-pero-su-responsable-ed-boon-juega-despiste-sobre-que-ofreceran_7070455_0.html",
@@ -250,5 +244,11 @@
     "resumen": "Un análisis mide el impacto económico de los The Game Awards y concluye que ganar el premio GOTY dispara notablemente las ventas de los videojuegos galardonados.",
     "enlace": "https://www.3djuegos.com/juegos/astro-bot-2024/noticias/ganar-goty-puede-disparar-ventas-videojuego-estar-nominado-otra-historia",
     "fecha": "2026-12-09T13:31:18+00:00"
+  },
+  {
+    "titulo": "Los padres del último Batman Arkham ganaron un GOTY y como \"regalo\" les cerraron. Han vuelto a la vida más fuertes que nunca",
+    "resumen": "El estudio Camouflaj se ha independizado de Meta tras sufrir recortes y cierres en su división de realidad virtual. Los creadores de Batman: Arkham Shadow recuperan su autonomía en plena crisis de…",
+    "enlace": "https://www.3djuegos.com/juegos/batman-arkham-shadow/noticias/padres-ultimo-batman-arkham-ganaron-goty-como-regalo-les-cerraron-han-vuelto-a-vida-fuertes-que-nunca",
+    "fecha": "2026-12-09T14:31:30+00:00"
   }
 ]
