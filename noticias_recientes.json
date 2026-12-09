@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Andrew Hulshult, compositor de Doom y Dusk, acumula casi 5.000 horas en Hunt: Showdown",
-    "resumen": "El compositor Andrew Hulshult repasa su trayectoria musical en el género FPS, desde sus inicios con Doom hasta sus recientes trabajos en Doom Eternal y las bandas sonoras de juegos retro.",
-    "enlace": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-    "fecha": "2026-12-07T03:31:13+00:00"
-  },
-  {
     "titulo": "El motivo por el que Path of Exile 2 es gratis sin que su diseño se vea afectado por ello",
     "resumen": "El director de Path of Exile 2 explica que la separación entre los equipos de diseño y monetización evita que las microtransacciones afecten a la jugabilidad del título.",
     "enlace": "https://vandal.elespanol.com/noticia/2026340012/el-motivo-por-el-que-path-of-exile-2-es-gratis-sin-que-su-diseno-se-vea-afectado-por-ello/",
@@ -250,5 +244,11 @@
     "resumen": "Blizzard ha anunciado una futura colaboración entre Overwatch y Fallout para la Temporada 6, revelada con un breve avance que muestra un Pip-Boy.",
     "enlace": "https://vandal.elespanol.com/noticia/2026342018/blizzard-lo-confirma-overwatch-tendra-una-inesperada-colaboracion-con-fallout/",
     "fecha": "2026-12-09T03:31:18+00:00"
+  },
+  {
+    "titulo": "CD Projekt actualiza Cyberpunk 2077: ¿qué cambios y novedades incluye el parche 2.51?",
+    "resumen": "CD Projekt ha lanzado el parche 2.51 para Cyberpunk 2077, que incluye correcciones de bugs, ajustes en armas y mejoras de rendimiento y visuales.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026342017/cd-projekt-actualiza-cyberpunk-2077-que-cambios-y-novedades-incluye-el-parche-251/",
+    "fecha": "2026-12-09T04:31:26+00:00"
   }
 ]
