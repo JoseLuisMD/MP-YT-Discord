@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Nickelodeon Cozy Adventures anuncia su llegada para el próximo año",
-    "resumen": "Trailmark Games ha anunciado Nickelodeon Cozy Adventures, un simulador de vida y aventuras inspirado en Animal Crossing protagonizado por personajes de Nicktoons.",
-    "enlace": "https://gameinformer.com/2026/12/08/nickelodeon-cozy-adventures-is-a-nicktoons-themed-spin-on-animal-crossing",
-    "fecha": "2026-12-08T21:31:20+00:00"
-  },
-  {
     "titulo": "Magic: The Gathering anuncia múltiples sets de expansiones basados en Star Wars",
     "resumen": "Wizards of the Coast ha anunciado una colaboración plurianual entre Magic: The Gathering y Star Wars para lanzar múltiples sets de expansiones basados en la franquicia.",
     "enlace": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
@@ -256,5 +250,11 @@
     "resumen": "Se ha filtrado un tráiler del remake de Star Wars: Knights Of The Old Republic tras aparecer brevemente en la tienda de Xbox. El avance muestra mejoras visuales, nuevos escenarios y un sistema de…",
     "enlace": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-star-wars-knights-of-the-old-republic-remake-trailer-has-leaked",
     "fecha": "2026-12-10T21:31:23+00:00"
+  },
+  {
+    "titulo": "La nueva banda de WoW: Forever resulta ser mucho más difícil de lo previsto por Blizzard",
+    "resumen": "La primera banda de World of Warcraft: Forever, Hyjal Summit, ha resultado ser excesivamente difícil para los jugadores. Blizzard ha admitido un desajuste y prepara cambios inminentes.",
+    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+    "fecha": "2026-12-10T23:31:13+00:00"
   }
 ]
