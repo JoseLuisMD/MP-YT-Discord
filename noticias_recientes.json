@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La próxima BlizzCon se celebrará en Anaheim en noviembre de 2028",
-    "resumen": "Blizzard Entertainment ha anunciado que la próxima BlizzCon se celebrará en el año 2028.",
-    "enlace": "https://www.eurogamer.es/la-proxima-blizzcon-se-celebrara-en-anaheim-en-noviembre-de-2028",
-    "fecha": "2026-12-08T02:31:29+00:00"
-  },
-  {
     "titulo": "La edición física de Earthion ya está de camino para Mega Drive y el cartucho brasileño va a ser un espectáculo",
     "resumen": "Earthion tendrá una edición física para Mega Drive en Brasil que incluirá luces LED integradas en el cartucho, superando a la versión japonesa.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/edicion-fisica-earthion-ya-esta-camino-para-mega-drive-cartucho-brasileno-va-ser-un-espectaculo_7070611_0.html",
@@ -250,5 +244,11 @@
     "resumen": "Se ha descubierto que Nintendo utiliza NDSR, su propio reescalador espacial basado en IA para Switch 2, en lugar de usar exclusivamente DLSS en sus juegos.",
     "enlace": "https://www.3djuegos.com/nintendo-switch-2/noticias/switch-2-lleva-ano-medio-guardando-secreto-nintendo-usa-para-mejorar-graficos-sus-juegos",
     "fecha": "2026-12-10T02:31:16+00:00"
+  },
+  {
+    "titulo": "The Game Awards: horarios, dónde ver y qué esperar del evento",
+    "resumen": "Los The Game Awards se celebran este jueves en directo desde Los Ángeles. El evento incluirá actuaciones musicales, tráilers de estreno mundial y la entrega de premios a los mejores juegos del año.",
+    "enlace": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+    "fecha": "2026-12-10T03:31:13+00:00"
   }
 ]

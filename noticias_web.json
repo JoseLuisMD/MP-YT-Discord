@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "The Game Awards: horarios, dónde ver y qué esperar del evento",
+    "resumen": "Los The Game Awards se celebran este jueves en directo desde Los Ángeles. El evento incluirá actuaciones musicales, tráilers de estreno mundial y la entrega de premios a los mejores juegos del año.",
+    "enlace": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-10T03:31:13+00:00"
+  },
+  {
     "titulo": "Switch 2 lleva año y medio guardando un secreto. Nintendo lo usa para mejorar los gráficos de sus juegos",
     "resumen": "Se ha descubierto que Nintendo utiliza NDSR, su propio reescalador espacial basado en IA para Switch 2, en lugar de usar exclusivamente DLSS en sus juegos.",
     "enlace": "https://www.3djuegos.com/nintendo-switch-2/noticias/switch-2-lleva-ano-medio-guardando-secreto-nintendo-usa-para-mejorar-graficos-sus-juegos",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-08T18:31:41+00:00"
-  },
-  {
-    "titulo": "Agent Stone regresa en el teaser de Sonic the Hedgehog 4 antes del tráiler de mañana",
-    "resumen": "Un nuevo teaser de Sonic the Hedgehog 4 muestra a Agent Stone en una extraña entrevista de trabajo antes de ser abducido al espacio. El primer tráiler oficial se estrenará mañana.",
-    "enlace": "https://gameinformer.com/2026/12/08/agent-stone-returns-in-sonic-the-hedgehog-4-teaser-ahead-of-debut-trailer-reveal",
-    "imagen": "https://static.gameinformer.com/sites/default/files/2026/12/08/a684209a/sonic-4-agent-stone.jpg",
-    "fuente": "Game Informer",
-    "idioma": "en",
-    "fecha": "2026-12-08T16:32:27+00:00"
   }
 ]
