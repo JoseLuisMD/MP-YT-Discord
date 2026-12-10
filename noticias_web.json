@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Switch 2 lleva año y medio guardando un secreto. Nintendo lo usa para mejorar los gráficos de sus juegos",
+    "resumen": "Se ha descubierto que Nintendo utiliza NDSR, su propio reescalador espacial basado en IA para Switch 2, en lugar de usar exclusivamente DLSS en sus juegos.",
+    "enlace": "https://www.3djuegos.com/nintendo-switch-2/noticias/switch-2-lleva-ano-medio-guardando-secreto-nintendo-usa-para-mejorar-graficos-sus-juegos",
+    "imagen": "https://i.blogs.es/1dc31d/original/1024_2000.jpeg",
+    "fuente": "3DJuegos",
+    "idioma": "es",
+    "fecha": "2026-12-10T02:31:16+00:00"
+  },
+  {
     "titulo": "Anuncian un videojuego oficial de Twin Peaks ambientado en los años 90",
     "resumen": "Observer Interactive desarrolla un juego oficial de Twin Peaks ambientado entre las temporadas dos y tres. La aventura se centra en la investigación y presenta un apartado visual retro inspirado en…",
     "enlace": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
@@ -259,14 +268,5 @@
     "fuente": "Game Informer",
     "idioma": "en",
     "fecha": "2026-12-08T16:32:27+00:00"
-  },
-  {
-    "titulo": "Square Enix Collective relanza su división internacional para publicar juegos indies",
-    "resumen": "Square Enix reactiva Square Enix Collective tras tres años de inactividad para centrarse en la publicación internacional de juegos independientes, comenzando con Vaultbreakers de BetaDwarf.",
-    "enlace": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-    "imagen": "https://assetsio.gnwcdn.com/Collective.png?width=690&quality=85&format=jpg",
-    "fuente": "Rock Paper Shotgun",
-    "idioma": "en",
-    "fecha": "2026-12-08T15:33:45+00:00"
   }
 ]

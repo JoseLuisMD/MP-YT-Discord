@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Overwatch tendrá una colaboración con Fallout",
-    "resumen": "Blizzard ha confirmado que Overwatch contará próximamente con una colaboración oficial con la saga Fallout.",
-    "enlace": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
-    "fecha": "2026-12-08T01:31:19+00:00"
-  },
-  {
     "titulo": "La próxima BlizzCon se celebrará en Anaheim en noviembre de 2028",
     "resumen": "Blizzard Entertainment ha anunciado que la próxima BlizzCon se celebrará en el año 2028.",
     "enlace": "https://www.eurogamer.es/la-proxima-blizzcon-se-celebrara-en-anaheim-en-noviembre-de-2028",
@@ -250,5 +244,11 @@
     "resumen": "Observer Interactive desarrolla un juego oficial de Twin Peaks ambientado entre las temporadas dos y tres. La aventura se centra en la investigación y presenta un apartado visual retro inspirado en…",
     "enlace": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
     "fecha": "2026-12-10T01:31:12+00:00"
+  },
+  {
+    "titulo": "Switch 2 lleva año y medio guardando un secreto. Nintendo lo usa para mejorar los gráficos de sus juegos",
+    "resumen": "Se ha descubierto que Nintendo utiliza NDSR, su propio reescalador espacial basado en IA para Switch 2, en lugar de usar exclusivamente DLSS en sus juegos.",
+    "enlace": "https://www.3djuegos.com/nintendo-switch-2/noticias/switch-2-lleva-ano-medio-guardando-secreto-nintendo-usa-para-mejorar-graficos-sus-juegos",
+    "fecha": "2026-12-10T02:31:16+00:00"
   }
 ]
