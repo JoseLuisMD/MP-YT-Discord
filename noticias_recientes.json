@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Llevamos 17 años esperando un nuevo Left 4 Dead, pero sus padres tienen otros planes y Steam acaba de arruinarles la sorpresa",
-    "resumen": "Una ficha de la beta cerrada de Back 4 Blood 2 ha aparecido en la base de datos de Steam, apuntando a un posible anuncio en los The Game Awards 2026.",
-    "enlace": "https://www.3djuegos.com/juegos/back-4-blood/noticias/llevamos-17-anos-esperando-nuevo-left-4-dead-sus-padres-tienen-otros-planes-steam-acaba-arruinarles-sorpresa",
-    "fecha": "2026-12-08T11:33:34+00:00"
-  },
-  {
     "titulo": "Blizzard restaurará la interfaz de World of Warcraft tras un fallo",
     "resumen": "Un error en la nueva actualización de World of Warcraft borró macros y configuraciones. Blizzard realizará un reinicio global para restaurar los datos el 10 de diciembre.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
@@ -250,5 +244,11 @@
     "resumen": "Un redactor descubre Warframe tras años en su lista de ignorados de Steam gracias a una actualización y destaca su profunda complejidad mecánica y movilidad.",
     "enlace": "https://www.3djuegos.com/juegos/warframe/noticias/he-pasado-6-anos-este-juego-accion-mi-lista-ignorados-steam-sus-creadores-me-han-convencido-que-estaba-equivocado",
     "fecha": "2026-12-10T11:31:16+00:00"
+  },
+  {
+    "titulo": "Phantom Blade 0 estrena una demo de 3 horas en PS5, pero solo para usuarios de PS+ Premium",
+    "resumen": "Phantom Blade 0 estrena una demo de tres horas en PS5. El contenido es exclusivo para los suscriptores del nivel PlayStation Plus Premium.",
+    "enlace": "https://www.hobbyconsolas.com/videojuegos/phantom-blade-0-estrena-una-demo-3-horas-ps5-pero-solo-para-usuarios-ps-premium_7071592_0.html",
+    "fecha": "2026-12-10T13:31:15+00:00"
   }
 ]
