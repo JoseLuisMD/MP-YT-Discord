@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "El nuevo juego del creador de DOOM estuvo en problemas, pero ahora la situación es muy diferente: \"Podemos hacer cosas que antes no podíamos\"",
-    "resumen": "Romero Games reduce su tamaño y enfoca su próximo juego tras perder la financiación de Microsoft en 2025 y afrontar una gran ola de despidos.",
-    "enlace": "https://www.3djuegos.com/pc/noticias/nuevo-juego-creador-doom-estuvo-problemas-ahora-situacion-muy-diferente-podemos-hacer-cosas-que-antes-no-podiamos",
-    "fecha": "2026-12-08T00:31:13+00:00"
-  },
-  {
     "titulo": "Overwatch tendrá una colaboración con Fallout",
     "resumen": "Blizzard ha confirmado que Overwatch contará próximamente con una colaboración oficial con la saga Fallout.",
     "enlace": "https://www.eurogamer.es/overwatch-tendra-una-colaboracion-con-fallout",
@@ -250,5 +244,11 @@
     "resumen": "Anunciado Twin Peaks The Game, una aventura de Observer Interactive, PM Studios y Paramount con los herederos de David Lynch. Situado entre la segunda y tercera temporada, el juego estará…",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/anunciado-twin-peaks-the-game-juego-oficial-para-consolas-pc-realizado-colaboracion-con-los-herederos-david-lynch_7071431_0.html",
     "fecha": "2026-12-10T00:31:13+00:00"
+  },
+  {
+    "titulo": "Anuncian un videojuego oficial de Twin Peaks ambientado en los años 90",
+    "resumen": "Observer Interactive desarrolla un juego oficial de Twin Peaks ambientado entre las temporadas dos y tres. La aventura se centra en la investigación y presenta un apartado visual retro inspirado en…",
+    "enlace": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+    "fecha": "2026-12-10T01:31:12+00:00"
   }
 ]

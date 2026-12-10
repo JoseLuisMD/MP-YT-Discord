@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Anuncian un videojuego oficial de Twin Peaks ambientado en los años 90",
+    "resumen": "Observer Interactive desarrolla un juego oficial de Twin Peaks ambientado entre las temporadas dos y tres. La aventura se centra en la investigación y presenta un apartado visual retro inspirado en…",
+    "enlace": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-10T01:31:12+00:00"
+  },
+  {
     "titulo": "Anunciado Twin Peaks The Game, el juego oficial para consolas y PC realizado en colaboración con los herederos de David Lynch",
     "resumen": "Anunciado Twin Peaks The Game, una aventura de Observer Interactive, PM Studios y Paramount con los herederos de David Lynch. Situado entre la segunda y tercera temporada, el juego estará…",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/anunciado-twin-peaks-the-game-juego-oficial-para-consolas-pc-realizado-colaboracion-con-los-herederos-david-lynch_7071431_0.html",
@@ -259,14 +268,5 @@
     "fuente": "Rock Paper Shotgun",
     "idioma": "en",
     "fecha": "2026-12-08T15:33:45+00:00"
-  },
-  {
-    "titulo": "Blizzard restaurará la interfaz de World of Warcraft tras un fallo",
-    "resumen": "Un error en la nueva actualización de World of Warcraft borró macros y configuraciones. Blizzard realizará un reinicio global para restaurar los datos el 10 de diciembre.",
-    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
-    "fuente": "PC Gamer",
-    "idioma": "en",
-    "fecha": "2026-12-08T13:31:24+00:00"
   }
 ]
