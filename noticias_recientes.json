@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Blizzard restaurará la interfaz de World of Warcraft tras un fallo",
-    "resumen": "Un error en la nueva actualización de World of Warcraft borró macros y configuraciones. Blizzard realizará un reinicio global para restaurar los datos el 10 de diciembre.",
-    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-    "fecha": "2026-12-08T13:31:24+00:00"
-  },
-  {
     "titulo": "Square Enix Collective relanza su división internacional para publicar juegos indies",
     "resumen": "Square Enix reactiva Square Enix Collective tras tres años de inactividad para centrarse en la publicación internacional de juegos independientes, comenzando con Vaultbreakers de BetaDwarf.",
     "enlace": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
@@ -250,5 +244,11 @@
     "resumen": "Phantom Blade 0 estrena una demo de tres horas en PS5. El contenido es exclusivo para los suscriptores del nivel PlayStation Plus Premium.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/phantom-blade-0-estrena-una-demo-3-horas-ps5-pero-solo-para-usuarios-ps-premium_7071592_0.html",
     "fecha": "2026-12-10T13:31:15+00:00"
+  },
+  {
+    "titulo": "La Navidad llega a GAME: las mejores ofertas en juegos, consolas, PC, accesorios, merchandising y más hasta el 25 de diciembre",
+    "resumen": "GAME ha anunciado su campaña de ofertas navideñas con descuentos en videojuegos, consolas, PC, accesorios y merchandising hasta el 25 de diciembre de 2026.",
+    "enlace": "https://www.hobbyconsolas.com/videojuegos/navidad-llega-game-las-mejores-ofertas-juegos-consolas-pc-accesorios-merchandising-mas-hasta-25-diciembre_7071791_0.html",
+    "fecha": "2026-12-10T14:31:19+00:00"
   }
 ]
