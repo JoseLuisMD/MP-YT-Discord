@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Los 10 mejores juegos de acción para jugar ahora mismo",
-    "resumen": "Un repaso a los juegos de acción más destacados y emocionantes del momento actual. La lista incluye títulos imprescindibles como Elden Ring y prioriza la relevancia actual.",
-    "enlace": "https://gameinformer.com/2026/12/09/top-10-action-games-to-play-right-now",
-    "fecha": "2026-12-09T19:31:17+00:00"
-  },
-  {
     "titulo": "El próximo 'rival de Pokémon', de los creadores de Crimson Desert, ya tiene fecha para su próximo gameplay",
     "resumen": "Pearl Abyss ha anunciado que mostrará nuevo gameplay de su RPG DokeV el 16 de diciembre. El lanzamiento de este MMO de captura de criaturas está previsto para la segunda mitad de 2028.",
     "enlace": "https://vandal.elespanol.com/noticia/2026343024/el-proximo-rival-de-pokemon-de-los-creadores-de-crimson-desert-ya-tiene-fecha-para-su-proximo-gameplay/",
@@ -250,5 +244,11 @@
     "resumen": "El contenido adicional Echoes of Spencer para Resident Evil Requiem llegará el 19 de marzo junto con nuevos aspectos, una sinfonía y una serie de animación.",
     "enlace": "https://gameinformer.com/2026/12/10/chris-redfield-returns-in-march-resident-evil-requiem-dlc-anthology-series-to-follow",
     "fecha": "2026-12-11T19:31:17+00:00"
+  },
+  {
+    "titulo": "Nueva revelacion de Final Fantasy VII muestra la lucha de Cloud y Advent Children",
+    "resumen": "Un nuevo avance de Final Fantasy VII Revelation muestra la lucha mental de Cloud, el apoyo de Tifa y la presencia de Kadaj de Advent Children. El juego llegara el 8 de abril de 2027.",
+    "enlace": "https://gameinformer.com/the-game-awards-2026/2026/12/10/new-final-fantasy-vii-revelation-highlights-clouds-struggle-advent",
+    "fecha": "2026-12-11T20:31:16+00:00"
   }
 ]
