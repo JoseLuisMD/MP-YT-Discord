@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "CD Projekt RED tiene interés en adquirir licencias ya existentes y los jugadores tienen claro cuál debe ser: \"por favor, comprad Mass Effect\"",
-    "resumen": "CD Projekt RED estudia la compra de licencias de videojuegos existentes si encajan en su estrategia. Tras este anuncio, los aficionados han pedido que adquieran los derechos de Mass Effect.",
-    "enlace": "https://www.hobbyconsolas.com/videojuegos/cd-projekt-red-tiene-interes-adquirir-licencias-ya-existentes-los-jugadores-tienen-claro-cual-debe-ser-por-favor-comprad-mass-effect_7070908_0.html",
-    "fecha": "2026-12-09T02:31:17+00:00"
-  },
-  {
     "titulo": "Blizzard lo confirma: Overwatch tendrá una inesperada colaboración con Fallout",
     "resumen": "Blizzard ha anunciado una futura colaboración entre Overwatch y Fallout para la Temporada 6, revelada con un breve avance que muestra un Pip-Boy.",
     "enlace": "https://vandal.elespanol.com/noticia/2026342018/blizzard-lo-confirma-overwatch-tendra-una-inesperada-colaboracion-con-fallout/",
@@ -256,5 +250,11 @@
     "resumen": "Shinji Mikami ha anunciado en The Game Awards tres nuevos títulos en desarrollo de su estudio Unbound: Project Sanguis, Codename: Rain y Lufona: Liors Nocturne.",
     "enlace": "https://gameinformer.com/the-game-awards-2026/2026/12/10/resident-evil-mastermind-shinji-mikami-reveals-3-games-from-his-new",
     "fecha": "2026-12-11T02:31:14+00:00"
+  },
+  {
+    "titulo": "Resident Evil anuncia la antología animada Fragments y un nuevo DLC para Requiem",
+    "resumen": "The Game Awards ha dejado dos grandes anuncios de Resident Evil: la antología animada Fragments con nueve estilos visuales diferentes y el DLC Echoes of Spencer para Requiem.",
+    "enlace": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+    "fecha": "2026-12-11T03:31:17+00:00"
   }
 ]
