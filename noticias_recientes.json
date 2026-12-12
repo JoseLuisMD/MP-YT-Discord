@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Único en el mundo: un ingeniero dedicó un año entero a integrar su PC en una mesa de escritorio",
-    "resumen": "Un ingeniero ha invertido un año en diseñar y fabricar un escritorio personalizado que integra por completo un potente PC Gaming de gama alta a la vista.",
-    "enlace": "https://www.3djuegos.com/tecnologia/noticias/unico-mundo-ingeniero-dedico-ano-entero-a-integrar-su-pc-mesa-escritorio",
-    "fecha": "2026-12-10T10:31:29+00:00"
-  },
-  {
     "titulo": "He pasado más de 6 años con este juego de acción en mi lista de ignorados de Steam. Sus creadores me han convencido de que estaba equivocado",
     "resumen": "Un redactor descubre Warframe tras años en su lista de ignorados de Steam gracias a una actualización y destaca su profunda complejidad mecánica y movilidad.",
     "enlace": "https://www.3djuegos.com/juegos/warframe/noticias/he-pasado-6-anos-este-juego-accion-mi-lista-ignorados-steam-sus-creadores-me-han-convencido-que-estaba-equivocado",
@@ -250,5 +244,11 @@
     "resumen": "Mina the Hollower, el nuevo juego independiente de Yacht Club Games, supera las expectativas al combinar referencias de Zelda, Castlevania y Bloodborne con mecánicas innovadoras.",
     "enlace": "https://vandal.elespanol.com/noticia/2026346006/los-26-del-26-mina-the-hollower-mucho-mas-que-una-carta-de-amor-a-los-zelda-2d/",
     "fecha": "2026-12-12T10:31:26+00:00"
+  },
+  {
+    "titulo": "Este mod de Skyrim consigue que matar a los NPC sea una experiencia terriblemente incómoda",
+    "resumen": "Un nuevo mod para The Elder Scrolls V: Skyrim obliga a los jugadores a dar la noticia de la muerte de los NPC a sus familiares, cuyos papeles interpretan los espectadores de Twitch.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026346008/este-mod-de-skyrim-consigue-que-matar-a-los-npc-sea-una-experiencia-terriblemente-incomoda/",
+    "fecha": "2026-12-12T11:31:20+00:00"
   }
 ]
