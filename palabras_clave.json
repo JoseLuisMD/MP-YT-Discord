@@ -1,13 +1,13 @@
 {
   "nivel_1": {
     "bayonetta": 14,
-    "castlevania": 64,
+    "castlevania": 65,
     "diablo": 64,
     "dragon quest": 52,
     "final fantasy": 180,
     "fire emblem": 33,
     "like a dragon": 25,
-    "mario": 144,
+    "mario": 145,
     "metal gear": 59,
     "metroid": 41,
     "monster hunter": 51,
@@ -22,7 +22,7 @@
     "xenoblade": 16,
     "yakuza": 36,
     "ys": 3,
-    "zelda": 277
+    "zelda": 278
   },
   "nivel_2": {
     "bandai namco": 14,
