@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "CD Projekt afirma que sus juegos seguirán creados por personas pese al uso de herramientas de IA",
+    "resumen": "CD Projekt Red planea aumentar su plantilla y estudiar posibles adquisiciones. El estudio asegura que la creatividad de sus juegos seguirá a cargo de personas, aunque investiga herramientas de IA.",
+    "enlace": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1920-80.jpg",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-13T02:31:15+00:00"
+  },
+  {
     "titulo": "Lost Order, el nuevo juego del escritor de Final Fantasy Tactics, aborda la lucha de clases",
     "resumen": "El escritor de Final Fantasy Tactics, Yasumi Matsuno, ha confirmado que Lost Order es un juego político que aborda la lucha de clases debido a los problemas actuales de la sociedad.",
     "enlace": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
@@ -259,14 +268,5 @@
     "fuente": "Vandal",
     "idioma": "es",
     "fecha": "2026-12-11T16:31:19+00:00"
-  },
-  {
-    "titulo": "Lost Order, el RPG de Yasumi Matsuno (Final Fantasy Tactics) anunciado en 2016, reaparece y saldrá en 2027",
-    "resumen": "Cygames ha vuelto a mostrar Lost Order, el RPG desarrollado por Yasumi Matsuno presentado inicialmente en 2016, cuyo lanzamiento está previsto para 2027.",
-    "enlace": "https://www.eurogamer.es/lost-order-el-rpg-free-to-play-de-yasumi-matsuno-final-fantasy-tactics-anunciado-en-2016-reaparece-y-saldra-en-2027",
-    "imagen": "https://assetsio.gnwcdn.com/Lost-Order.webp?width=690&quality=85&format=jpg",
-    "fuente": "Eurogamer.es",
-    "idioma": "es",
-    "fecha": "2026-12-11T15:31:16+00:00"
   }
 ]
