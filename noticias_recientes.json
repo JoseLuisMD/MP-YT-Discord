@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Anunciados los videojuegos que aparecerán en la segunda temporada de Secret Level",
-    "resumen": "Se ha anunciado el catálogo de juegos de la segunda temporada de Secret Level, que incluirá Halo, Warcraft y Pong. La serie se estrenará en Amazon Prime en verano de 2027.",
-    "enlace": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-    "fecha": "2026-12-12T02:33:25+00:00"
-  },
-  {
     "titulo": "Tráiler oficial del remake de Star Wars: Knights of the Old Republic",
     "resumen": "Saber Interactive ha presentado el primer tráiler oficial del remake de Star Wars: Knights of the Old Republic, mostrando combate en tiempo real y nuevos actores de voz.",
     "enlace": "https://gameinformer.com/the-game-awards-2026/2026/12/10/update-first-trailer-for-star-wars-knights-of-the-old-republic",
@@ -256,5 +250,11 @@
     "resumen": "Free Game Claimer es una extensión para navegadores que permite reclamar de forma automática los juegos gratuitos de Epic Games Store, GOG, Amazon Luna e IndieGala.",
     "enlace": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
     "fecha": "2026-12-14T02:31:13+00:00"
+  },
+  {
+    "titulo": "Si tienes un PC gaming, Microsoft quiere darte una alegría en 2027. La clave está en Windows 11",
+    "resumen": "Microsoft busca optimizar el rendimiento de los videojuegos en Windows 11 de cara a 2027 mediante colaboraciones con fabricantes de hardware y desarrolladores.",
+    "enlace": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
+    "fecha": "2026-12-14T03:31:25+00:00"
   }
 ]

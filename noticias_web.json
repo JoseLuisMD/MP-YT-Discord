@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Si tienes un PC gaming, Microsoft quiere darte una alegría en 2027. La clave está en Windows 11",
+    "resumen": "Microsoft busca optimizar el rendimiento de los videojuegos en Windows 11 de cara a 2027 mediante colaboraciones con fabricantes de hardware y desarrolladores.",
+    "enlace": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
+    "imagen": "https://i.blogs.es/1f80bd/windows11_xbox-1-/1024_2000.png",
+    "fuente": "3DJuegos",
+    "idioma": "es",
+    "fecha": "2026-12-14T03:31:25+00:00"
+  },
+  {
     "titulo": "Ya no tienes excusa para no reclamar los juegos gratis de Steam y Epic Games Store. Hay una herramienta que lo hace automáticamente por ti",
     "resumen": "Free Game Claimer es una extensión para navegadores que permite reclamar de forma automática los juegos gratuitos de Epic Games Store, GOG, Amazon Luna e IndieGala.",
     "enlace": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-12T18:31:24+00:00"
-  },
-  {
-    "titulo": "Resident Evil Fragments: todo sobre la nueva serie de antología de Capcom",
-    "resumen": "Capcom ha anunciado Resident Evil Fragments, una serie de animación episódica y canon que explorará la historia de los juegos principales, desde Resident Evil 0 hasta el 8.",
-    "enlace": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png",
-    "fuente": "PC Gamer",
-    "idioma": "en",
-    "fecha": "2026-12-12T16:31:12+00:00"
   }
 ]
