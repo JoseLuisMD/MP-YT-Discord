@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Tráiler oficial del remake de Star Wars: Knights of the Old Republic",
-    "resumen": "Saber Interactive ha presentado el primer tráiler oficial del remake de Star Wars: Knights of the Old Republic, mostrando combate en tiempo real y nuevos actores de voz.",
-    "enlace": "https://gameinformer.com/the-game-awards-2026/2026/12/10/update-first-trailer-for-star-wars-knights-of-the-old-republic",
-    "fecha": "2026-12-12T03:31:08+00:00"
-  },
-  {
     "titulo": "Uno de los mejores JRPG de la historia anuncia su remake. Bandai Namco sorprende a todo el mundo con un nuevo Tales of the Abyss",
     "resumen": "Bandai Namco ha anunciado Tales of the Abyss Reprise, un remake del clásico JRPG con gráficos renovados y un sistema de combate inspirado en Tales of Arise.",
     "enlace": "https://www.3djuegos.com/juegos/tales-of-the-abyss/noticias/uno-mejores-jrpg-historia-anuncia-su-remake-bandai-namco-sorprende-a-todo-mundo-nuevo-tales-of-the-abyss",
@@ -256,5 +250,11 @@
     "resumen": "Microsoft busca optimizar el rendimiento de los videojuegos en Windows 11 de cara a 2027 mediante colaboraciones con fabricantes de hardware y desarrolladores.",
     "enlace": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
     "fecha": "2026-12-14T03:31:25+00:00"
+  },
+  {
+    "titulo": "Esta extensión para navegadores reclama automáticamente todos los juegos gratuitos de PC",
+    "resumen": "Una nueva extensión para navegadores reclama automáticamente juegos gratuitos de PC en cinco tiendas digitales diferentes sin solicitar contraseñas ni almacenar datos.",
+    "enlace": "https://www.vidaextra.com/pc/esta-extension-para-navegadores-reclama-automaticamente-todos-juegos-gratuitos-pc",
+    "fecha": "2026-12-14T04:31:07+00:00"
   }
 ]
