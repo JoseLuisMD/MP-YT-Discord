@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Una de las mejores series de la historia tendrá videojuego. Fue tan buena que inspiró a Alan Wake y a muchos otros títulos de terror",
-    "resumen": "Se ha anunciado Twin Peaks: The Game, un título de aventuras y terror inspirado en clásicos de PS1 que contará con la colaboración de Mark Frost y se situará entre la segunda y tercera temporada.",
-    "enlace": "https://www.3djuegos.com/juegos/twin-peaks-the-game/noticias/mejores-series-historia-tendra-videojuego-fue-buena-que-inspiro-a-alan-wake-a-muchos-otros-titulos-terror",
-    "fecha": "2026-12-13T00:31:24+00:00"
-  },
-  {
     "titulo": "Lost Order, el nuevo juego del escritor de Final Fantasy Tactics, aborda la lucha de clases",
     "resumen": "El escritor de Final Fantasy Tactics, Yasumi Matsuno, ha confirmado que Lost Order es un juego político que aborda la lucha de clases debido a los problemas actuales de la sociedad.",
     "enlace": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
@@ -256,5 +250,11 @@
     "resumen": "CD Projekt Red ha ofrecido detalles sobre su enfoque a la hora de incluir celebridades en sus juegos para dar vida a personajes memorables.",
     "enlace": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
     "fecha": "2026-12-15T00:31:14+00:00"
+  },
+  {
+    "titulo": "CD Projekt habla sobre la vuelta de Geralt en The Witcher 4: no será un personaje jugable",
+    "resumen": "CD Projekt ha confirmado que Geralt de Rivia aparecerá en The Witcher 4, pero Ciri será la única protagonista jugable de esta nueva trilogía.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026348013/cd-projekt-habla-sobre-la-vuelta-de-geralt-en-the-witcher-4-no-sera-un-personaje-jugable/",
+    "fecha": "2026-12-15T01:33:35+00:00"
   }
 ]
