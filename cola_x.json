@@ -1,5 +1,15 @@
 [
   {
+    "id": "090f13faab81",
+    "tipo": "noticia",
+    "proyecto": "mundospixelados",
+    "titulo": "Final Fantasy VII Revelation detalla las especificaciones mínimas y recomendadas en PC, sin detallar tecnologías de escalado y confirmando el uso de Denuvo",
+    "enlace": "https://www.hobbyconsolas.com/videojuegos/final-fantasy-vii-revelation-detalla-las-especificaciones-minimas-recomendadas-pc-sin-detallar-tecnologias-escalado-confirmando-uso-denuvo_7073772_0.html",
+    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/15/6b214820e96715-85093416.jpeg",
+    "fecha": "2026-12-15T14:31:34+00:00",
+    "texto": "Square Enix ha publicado los exigentes requisitos mínimos, recomendados y ultra para la versión de PC de Final Fantasy VII Revelation, que incluirá Denuvo.\n\n🖋️ Hobby Consolas\n\n#FinalFantasyVIIRevelation #SquareEnix #PCGaming #Denuvo #Videojuegos\n\nhttps://www.hobbyconsolas.com/videojuegos/final-fantasy-vii-revelation-detalla-las-especificaciones-minimas-recomendadas-pc-sin-detallar-tecnologias-escalado-confirmando-uso-denuvo_7073772_0.html"
+  },
+  {
     "id": "30f0b3491aac",
     "tipo": "noticia",
     "proyecto": "mundospixelados",
@@ -518,16 +528,6 @@
     "imagen": "https://i.blogs.es/796d16/untitled/1024_2000.jpeg",
     "fecha": "2026-12-13T06:31:10+00:00",
     "texto": "Los creadores de Untitled Goose Game han retirado el juego de la tienda de Xbox en protesta por los contratos tecnológicos de Microsoft con el ejército israelí.\n\n✏️ 3DJuegos\n\n#UntitledGooseGame #Xbox #Microsoft #BDS #Videojuegos\n\nhttps://www.3djuegos.com/juegos/untitled-goose-game/noticias/tiene-96-buenas-notas-steam-goty-a-sus-espaldas-ha-desaparecido-xbox-cuestion-humanitaria"
-  },
-  {
-    "id": "8c2a8c797651",
-    "tipo": "noticia",
-    "proyecto": "mundospixelados",
-    "titulo": "Se inspira en la Guerra Civil española y es uno de los juegos más realistas que he probado en mucho tiempo pese a estar protagonizado por robots gigantes",
-    "enlace": "https://www.3djuegos.com/juegos/iron-nest-heavy-turret-simulator/noticias/se-inspira-guerra-civil-espanola-uno-juegos-realistas-que-he-probado-mucho-tiempo-pese-a-estar-protagonizado-robots-gigantes",
-    "imagen": "https://i.blogs.es/32671b/iron-nest-00/1024_2000.jpeg",
-    "fecha": "2026-12-13T05:31:10+00:00",
-    "texto": "Iron Nest, Heavy Turret Simulator es un simulador de artillería dieselpunk desarrollado por dos personas e inspirado en la Guerra Civil española donde controlamos un tanque cuadrúpedo.\n\n📑 3DJuegos\n\n#IronNest #Simulador #Dieselpunk #Videojuegos\n\nhttps://www.3djuegos.com/juegos/iron-nest-heavy-turret-simulator/noticias/se-inspira-guerra-civil-espanola-uno-juegos-realistas-que-he-probado-mucho-tiempo-pese-a-estar-protagonizado-robots-gigantes"
   },
   {
     "id": "4d8a84d6aeed",
