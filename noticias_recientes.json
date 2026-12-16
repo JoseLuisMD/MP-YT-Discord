@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Si tienes un PC gaming, Microsoft quiere darte una alegría en 2027. La clave está en Windows 11",
-    "resumen": "Microsoft busca optimizar el rendimiento de los videojuegos en Windows 11 de cara a 2027 mediante colaboraciones con fabricantes de hardware y desarrolladores.",
-    "enlace": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
-    "fecha": "2026-12-14T03:31:25+00:00"
-  },
-  {
     "titulo": "Esta extensión para navegadores reclama automáticamente todos los juegos gratuitos de PC",
     "resumen": "Una nueva extensión para navegadores reclama automáticamente juegos gratuitos de PC en cinco tiendas digitales diferentes sin solicitar contraseñas ni almacenar datos.",
     "enlace": "https://www.vidaextra.com/pc/esta-extension-para-navegadores-reclama-automaticamente-todos-juegos-gratuitos-pc",
@@ -250,5 +244,11 @@
     "resumen": "Bandai Namco ya es compatible con el programa de disco a digital de Xbox. Un total de 16 juegos físicos, como Elden Ring, se han añadido al sistema.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/bandai-namco-se-apunta-programa-disco-digital-xbox-elden-ring-ace-combat-8-dark-souls-2-the-blood-of-dawnwalker-mas-juegos-editora-nipona-ya-son-compatibles_7073972_0.html",
     "fecha": "2026-12-16T03:31:12+00:00"
+  },
+  {
+    "titulo": "El tan esperado regreso de uno de los JRPG más excepcionales en los Game Awards ya se está convirtiendo en un fiasco",
+    "resumen": "El anuncio de Tales of the Abyss Reprise en The Game Awards ha generado dudas y enfado entre los fans tras confirmarse que será una reinterpretación y no un remake fiel.",
+    "enlace": "https://www.vidaextra.com/rpg/esperado-regreso-uno-jrpg-excepcionales-game-awards-se-esta-convirtiendo-fiasco",
+    "fecha": "2026-12-16T04:31:19+00:00"
   }
 ]
