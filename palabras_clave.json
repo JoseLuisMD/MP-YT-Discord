@@ -25,10 +25,10 @@
     "zelda": 287
   },
   "nivel_2": {
-    "bandai namco": 16,
+    "bandai namco": 17,
     "blizzard": 12,
     "capcom": 21,
-    "cd projekt": 55,
+    "cd projekt": 56,
     "jrpg": 11,
     "kojima": 5,
     "konami": 4,
@@ -38,9 +38,9 @@
     "monolith": 3,
     "nis america": 0,
     "platinum games": 0,
-    "sega": 25,
+    "sega": 26,
     "spike chunsoft": 2,
-    "square enix": 5,
+    "square enix": 6,
     "survival horror": 7,
     "xseed": 0
   },
