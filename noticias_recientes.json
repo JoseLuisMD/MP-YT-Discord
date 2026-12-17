@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Sonic Heroes recibe un ambicioso remake en Unreal Engine 5.4 con Project Heroes",
-    "resumen": "El desarrollador independiente Sytrus ha mostrado un avance jugable de Project Heroes, un remake completo de Sonic Heroes creado en solitario con Unreal Engine 5.4.",
-    "enlace": "https://www.generationamiga.com/2026/12/15/sonic-heroes-gets-an-ambitious-unreal-engine-5-4-remake-with-project-heroes/",
-    "fecha": "2026-12-15T20:31:19+00:00"
-  },
-  {
     "titulo": "\"Teníamos 4 milisegundos para revisar cada enlace\". La guerra de LaLiga contra las VPN sigue adelante y Proton anuncia que apelará ante la justicia española",
     "resumen": "La justicia española ordena a Proton cumplir con los bloqueos de webs solicitados por LaLiga pese a los posibles errores. La empresa suiza ha anunciado que recurrirá la decisión judicial.",
     "enlace": "https://www.3djuegos.com/tecnologia/noticias/teniamos-4-milisegundos-para-revisar-cada-enlace-guerra-laliga-vpn-sigue-adelante-proton-anuncia-que-apelara-justicia-espanola",
@@ -250,5 +244,11 @@
     "resumen": "Un video conmemorativo de Capcom habria mostrado pistas sobre una posible remasterizacion de Mega Man Legends mediante texturas mejoradas y un nuevo cielo.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/capcom-podria-estar-trabajando-una-remasterizacion-mega-man-legends-ya-han-ensenado_7075011_0.html",
     "fecha": "2026-12-17T20:31:41+00:00"
+  },
+  {
+    "titulo": "Metroid Prime: Federation Force llega a Windows con multijugador online restaurado",
+    "resumen": "El juego Metroid Prime: Federation Force ya se puede jugar de forma nativa en Windows gracias al proyecto Recomp Force, desarrollado por gminustwo.",
+    "enlace": "https://www.generationamiga.com/2026/12/17/metroid-prime-federation-force-comes-to-windows-with-restored-online-multiplayer/",
+    "fecha": "2026-12-17T21:31:25+00:00"
   }
 ]
