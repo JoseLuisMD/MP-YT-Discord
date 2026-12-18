@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Sonic Shuffle llega a Windows con un port nativo y multijugador online",
-    "resumen": "El desarrollador ch1ppyone lanza Sonic Shuffle Recompiled, portando el juego de Dreamcast a Windows, macOS y Android con un nuevo modo multijugador online.",
-    "enlace": "https://www.generationamiga.com/2026/12/16/sonic-shuffle-brings-segas-colourful-dreamcast-party-game-to-windows/",
-    "fecha": "2026-12-16T18:31:25+00:00"
-  },
-  {
     "titulo": "Final Fantasy Dimensions llega a Windows, Linux y macOS",
     "resumen": "El desarrollador ogdanimal ha lanzado FFDimensions-Recomp, una adaptación del RPG móvil de Square Enix para PC y Android con gráficos mejorados y soporte para mandos.",
     "enlace": "https://www.generationamiga.com/2026/12/16/final-fantasy-dimensions-comes-to-windows-linux-and-macos-with-enhanced-graphics/",
@@ -256,5 +250,11 @@
     "resumen": "Neon ha adquirido los derechos mundiales para producir una película basada en la saga de terror Outlast junto a Vertigo Entertainment y Red Barrels.",
     "enlace": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
     "fecha": "2026-12-18T18:31:19+00:00"
+  },
+  {
+    "titulo": "Las 10 mejores introducciones de videojuegos de todos los tiempos",
+    "resumen": "El equipo de Game Informer selecciona las diez mejores introducciones de la historia de los videojuegos, destacando momentos iniciales inolvidables.",
+    "enlace": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
+    "fecha": "2026-12-18T19:31:15+00:00"
   }
 ]
