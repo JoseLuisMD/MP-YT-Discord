@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Final Fantasy Dimensions llega a Windows, Linux y macOS",
-    "resumen": "El desarrollador ogdanimal ha lanzado FFDimensions-Recomp, una adaptación del RPG móvil de Square Enix para PC y Android con gráficos mejorados y soporte para mandos.",
-    "enlace": "https://www.generationamiga.com/2026/12/16/final-fantasy-dimensions-comes-to-windows-linux-and-macos-with-enhanced-graphics/",
-    "fecha": "2026-12-16T19:31:14+00:00"
-  },
-  {
     "titulo": "World of Warcraft: Forever continuará aplicando nerfs a sus caras bandas",
     "resumen": "El juego ajustará sus costosas bandas tras reconocer que la dificultad de lanzamiento no fue la adecuada. También se valoran cambios en los caros consumibles.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
@@ -256,5 +250,11 @@
     "resumen": "El equipo de Game Informer selecciona las diez mejores introducciones de la historia de los videojuegos, destacando momentos iniciales inolvidables.",
     "enlace": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
     "fecha": "2026-12-18T19:31:15+00:00"
+  },
+  {
+    "titulo": "El jefe de RGG Studio resta importancia a las jugadoras de Like A Dragon",
+    "resumen": "El máximo responsable de RGG Studio ha afirmado que le daría igual que las jugadoras abandonen la saga Like A Dragon si son reemplazadas por hombres para mantener las ventas.",
+    "enlace": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+    "fecha": "2026-12-18T20:31:31+00:00"
   }
 ]
