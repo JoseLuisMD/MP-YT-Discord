@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "\"Teníamos 4 milisegundos para revisar cada enlace\". La guerra de LaLiga contra las VPN sigue adelante y Proton anuncia que apelará ante la justicia española",
-    "resumen": "La justicia española ordena a Proton cumplir con los bloqueos de webs solicitados por LaLiga pese a los posibles errores. La empresa suiza ha anunciado que recurrirá la decisión judicial.",
-    "enlace": "https://www.3djuegos.com/tecnologia/noticias/teniamos-4-milisegundos-para-revisar-cada-enlace-guerra-laliga-vpn-sigue-adelante-proton-anuncia-que-apelara-justicia-espanola",
-    "fecha": "2026-12-15T23:31:12+00:00"
-  },
-  {
     "titulo": "Llevo 15 años comprando juegos en esta tienda de PC y siempre que puedo la recomiendo. Hoy puedes conseguir más de 600 juegos de su catálogo por menos de 200 euros",
     "resumen": "La tienda digital GOG ha dado inicio a sus rebajas de invierno con descuentos en más de 9.000 juegos de PC sin DRM, incluyendo cientos de títulos por menos de dos euros.",
     "enlace": "https://www.3djuegos.com/pc/noticias/llevo-15-anos-comprando-juegos-esta-tienda-pc-puedo-recomiendo-hoy-puedes-conseguir-600-juegos-su-catalogo-200-euros",
@@ -256,5 +250,11 @@
     "resumen": "Masayoshi Yokoyama, director de Ryu Ga Gotoku Studio, afirma que no cambiará el tono de Like a Dragon para atraer o retener a las jugadoras. La saga ha visto crecer su público femenino hasta el 40%…",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/director-ryu-ga-gotoku-no-le-importa-si-las-mujeres-que-juegan-like-dragon-se-marchan-todas-siempre-cuando-los-hombres-sigan-jugando_7075057_0.html",
     "fecha": "2026-12-17T23:31:30+00:00"
+  },
+  {
+    "titulo": "La demo de Stranger Than Heaven llega a consolas pero se ausenta en PC hasta su lanzamiento",
+    "resumen": "Stranger Than Heaven estrena su demo en consolas, mientras que los jugadores de PC deberán esperar al lanzamiento del juego completo el 15 de enero.",
+    "enlace": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+    "fecha": "2026-12-18T00:31:08+00:00"
   }
 ]
