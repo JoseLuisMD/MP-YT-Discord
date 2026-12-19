@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Cómo uno de los primeros servicios de juego online compró a un famoso desarrollador japonés",
+    "resumen": "La historia de Dwango repasa los orígenes de este pionero servicio de internet de los noventa y su evolución hasta convertirse en una gran empresa en Japón.",
+    "enlace": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2026-12-19T19:31:21+00:00"
+  },
+  {
     "titulo": "Metal Gear Solid 1 alcanza los 60 fps gracias a un nuevo parche de los fans",
     "resumen": "El mod MGSM2Fix en su versión 4.0 permite que la versión de Metal Gear Solid 1 en la Master Collection funcione a 60 fps e incluye mejoras como HUD panorámico y correcciones.",
     "enlace": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
@@ -259,14 +268,5 @@
     "fuente": "Vandal",
     "idioma": "es",
     "fecha": "2026-12-18T09:31:23+00:00"
-  },
-  {
-    "titulo": "Dave the Diver anuncia soporte oficial de mods para 2027 y la retirada de sus DLCs",
-    "resumen": "Dave the Diver recibira soporte oficial de mods en colaboracion con CurseForge a partir de 2027. Ademas, los DLCs de Like a Dragon y Godzilla seran retirados este mes.",
-    "enlace": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
-    "imagen": "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=690&quality=85&format=jpg",
-    "fuente": "Rock Paper Shotgun",
-    "idioma": "en",
-    "fecha": "2026-12-18T08:31:15+00:00"
   }
 ]
