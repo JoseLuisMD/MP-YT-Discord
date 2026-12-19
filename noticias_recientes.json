@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "GTA 6 y Zelda Ocarina of Time ya son los juegos más vendidos en EE. UU. para sus respectivas consolas",
-    "resumen": "Circana revela que noviembre batió récord de ingresos en EE. UU. impulsado por el histórico estreno de Grand Theft Auto VI y The Legend of Zelda: Ocarina of Time Remake.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026351036/gta-6-y-zelda-ocarina-of-time-ya-son-los-juegos-mas-vendidos-en-ee-uu-para-sus-respectivas-consolas/",
-    "fecha": "2026-12-17T16:31:16+00:00"
-  },
-  {
     "titulo": "Ya puedes jugar gratis a Stranger Than Heaven, la nueva aventura de acción de los creadores de Yakuza",
     "resumen": "SEGA y Ryu Ga Gotoku Studio han publicado una demo gratuita del prólogo de Stranger Than Heaven para PS5 y Xbox Series, permitiendo transferir los progresos al juego completo.",
     "enlace": "https://vandal.elespanol.com/noticia/2026351034/ya-puedes-jugar-gratis-a-stranger-than-heaven-la-nueva-aventura-de-accion-de-los-creadores-de-yakuza/",
@@ -256,5 +250,11 @@
     "resumen": "Un repaso al género de los MMOs y a los títulos ideales que al autor le encantaría ver convertidos en realidad a pesar de la difícil situación actual de la industria.",
     "enlace": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
     "fecha": "2026-12-19T16:31:21+00:00"
+  },
+  {
+    "titulo": "Metal Gear Solid 1 alcanza los 60 fps gracias a un nuevo parche de los fans",
+    "resumen": "El mod MGSM2Fix en su versión 4.0 permite que la versión de Metal Gear Solid 1 en la Master Collection funcione a 60 fps e incluye mejoras como HUD panorámico y correcciones.",
+    "enlace": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+    "fecha": "2026-12-19T18:31:19+00:00"
   }
 ]
