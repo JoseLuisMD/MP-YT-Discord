@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Coinflict es un RPG roguelite inspirado en Pokémon donde el dinero es tu propia salud",
+    "resumen": "Anuncian Coinflict, un RPG roguelite inspirado en Pokémon donde cada moneda representa la salud del jugador y hay que gastar dinero para progresar.",
+    "enlace": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+    "imagen": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg",
+    "fuente": "Rock Paper Shotgun",
+    "idioma": "en",
+    "fecha": "2026-12-20T00:31:16+00:00"
+  },
+  {
     "titulo": "Xbox anuncia una película de Halo y una serie de Warcraft producida por Kilter Films",
     "resumen": "Xbox XP ha anunciado el desarrollo de una película de Halo y una serie de televisión de Warcraft producida por Kilter Films, responsables de la serie Fallout.",
     "enlace": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
@@ -259,14 +268,5 @@
     "fuente": "Vandal",
     "idioma": "es",
     "fecha": "2026-12-18T14:31:25+00:00"
-  },
-  {
-    "titulo": "GTA 6 tendrá figuras oficiales de una marca que crea productos de Disney, Marvel y Pokémon",
-    "resumen": "Sideshow y Rockstar Games han anunciado una futura coleccion de figuras oficiales a escala 1:6 basadas en Grand Theft Auto VI, aunque aun no hay precios ni fechas.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026352020/gta-6-tendra-figuras-oficiales-de-una-marca-que-crea-productos-de-disney-marvel-y-pokemon/",
-    "imagen": "https://media.vandal.net/m/12-2026/18/2026121812393214_1.jpg",
-    "fuente": "Vandal",
-    "idioma": "es",
-    "fecha": "2026-12-18T13:31:27+00:00"
   }
 ]
