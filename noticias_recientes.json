@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La demo de Stranger Than Heaven llega a consolas pero se ausenta en PC hasta su lanzamiento",
-    "resumen": "Stranger Than Heaven estrena su demo en consolas, mientras que los jugadores de PC deberán esperar al lanzamiento del juego completo el 15 de enero.",
-    "enlace": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
-    "fecha": "2026-12-18T00:31:08+00:00"
-  },
-  {
     "titulo": "El sucesor espiritual de Castlevania vuelve a dar señales de vida con un nuevo vídeo de su ambiciosa precuela",
     "resumen": "ArtPlay y 505 Games han publicado un nuevo vídeo de Bloodstained: The Scarlet Engagement, la precuela de Ritual of the Night. Esta aventura de acción en 2,5D llegará en 2027 a PS5, Xbox Series y PC.",
     "enlace": "https://vandal.elespanol.com/noticia/2026351042/el-sucesor-espiritual-de-castlevania-vuelve-a-dar-senales-de-vida-con-un-nuevo-video-de-su-ambiciosa-precuela/",
@@ -256,5 +250,11 @@
     "resumen": "Anuncian Coinflict, un RPG roguelite inspirado en Pokémon donde cada moneda representa la salud del jugador y hay que gastar dinero para progresar.",
     "enlace": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
     "fecha": "2026-12-20T00:31:16+00:00"
+  },
+  {
+    "titulo": "Los requisitos recomendados de Persona 4 Revival sorprenden por su exigencia",
+    "resumen": "Se han publicado en Steam los requisitos de sistema de Persona 4 Revival, destacando unos componentes recomendados elevados a pesar de tratarse de la nueva versión de un título de PlayStation 2.",
+    "enlace": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+    "fecha": "2026-12-20T01:31:16+00:00"
   }
 ]
