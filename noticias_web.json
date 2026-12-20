@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Vampire Party es el nuevo spin-off de Vampire Survivors inspirado en Poy Poy de PS1",
+    "resumen": "Vampire Party es un nuevo spin-off de Vampire Survivors desarrollado por poncle. Se trata de un juego multijugador local de estilo festivo que rinde homenaje al título de PS1 Poy Poy.",
+    "enlace": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+    "imagen": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg",
+    "fuente": "Rock Paper Shotgun",
+    "idioma": "en",
+    "fecha": "2026-12-20T02:31:16+00:00"
+  },
+  {
     "titulo": "Los requisitos recomendados de Persona 4 Revival sorprenden por su exigencia",
     "resumen": "Se han publicado en Steam los requisitos de sistema de Persona 4 Revival, destacando unos componentes recomendados elevados a pesar de tratarse de la nueva versión de un título de PlayStation 2.",
     "enlace": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-18T16:31:18+00:00"
-  },
-  {
-    "titulo": "Una patente de Nintendo aborda el problema de Switch 2 con el almacenamiento mediante IA",
-    "resumen": "Nintendo patenta una tecnología basada en inteligencia artificial para comprimir archivos de videojuegos sin perder calidad y solucionar los límites de almacenamiento en Switch 2.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026352022/una-patente-de-nintendo-aborda-el-problema-de-switch-2-con-el-almacenamiento-mediante-ia/",
-    "imagen": "https://media.vandal.net/m/12-2026/18/2026121813232613_1.jpg",
-    "fuente": "Vandal",
-    "idioma": "es",
-    "fecha": "2026-12-18T15:33:37+00:00"
   }
 ]
