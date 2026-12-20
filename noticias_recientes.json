@@ -1,17 +1,5 @@
 [
   {
-    "titulo": "Las 10 mejores introducciones de videojuegos de todos los tiempos",
-    "resumen": "El equipo de Game Informer selecciona las diez mejores introducciones de la historia de los videojuegos, destacando momentos iniciales inolvidables.",
-    "enlace": "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video-game-intros-of-all-time",
-    "fecha": "2026-12-18T19:31:15+00:00"
-  },
-  {
-    "titulo": "El jefe de RGG Studio resta importancia a las jugadoras de Like A Dragon",
-    "resumen": "El máximo responsable de RGG Studio ha afirmado que le daría igual que las jugadoras abandonen la saga Like A Dragon si son reemplazadas por hombres para mantener las ventas.",
-    "enlace": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-    "fecha": "2026-12-18T20:31:31+00:00"
-  },
-  {
     "titulo": "El director de Final Fantasy VII Revelation comenta qué habría podido cambiar sobre la trilogía Remake",
     "resumen": "Naoki Hamaguchi, director de la trilogía, reflexiona sobre el primer episodio y admite que le habría gustado ofrecer más libertad en Midgar, aunque reconoce que esto habría exigido modificar el guion.",
     "enlace": "https://vandal.elespanol.com/noticia/2026352023/el-director-de-final-fantasy-vii-revelation-comenta-que-habria-podido-cambiar-sobre-la-trilogia-remake/",
@@ -256,5 +244,11 @@
     "resumen": "Recuperamos el análisis original de The Witcher publicado en PC Gamer en 2007. El artículo repasa los elementos clave de este RPG de acción para PC.",
     "enlace": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
     "fecha": "2026-12-20T19:33:39+00:00"
+  },
+  {
+    "titulo": "DokeV reaparece tras 5 años y confirma su lanzamiento para 2028",
+    "resumen": "El juego de mundo abierto DokeV ha mostrado un nuevo tráiler con minijuegos y ha confirmado su ventana de lanzamiento para 2028.",
+    "enlace": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+    "fecha": "2026-12-20T21:06:09+00:00"
   }
 ]
