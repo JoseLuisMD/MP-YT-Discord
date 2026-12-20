@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Path of Exile 2 se enfrenta actualmente a un problema que Diablo resolvió hace 12 años",
-    "resumen": "La campaña de Path of Exile 2 requiere completarse con cada nuevo personaje, un problema de duración que Diablo solucionó hace años.",
-    "enlace": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/path-of-exile-2-se-enfrenta-actualmente-a-problema-que-diablo-resolvio-hace-12-anos",
-    "fecha": "2026-12-18T02:31:32+00:00"
-  },
-  {
     "titulo": "Anunciados The Legend of Heroes: Trails Beyond the Horizon II y remakes de Trails in the Sky the 3rd y Trails from Zero",
     "resumen": "Falcom ha anunciado el desarrollo de los nuevos títulos de la serie The Legend of Heroes, incluyendo una secuela y dos remakes.",
     "enlace": "https://www.eurogamer.es/anunciados-the-legend-of-heroes-trails-beyond-the-horizon-ii-y-remakes-de-trails-in-the-sky-the-3rd-y-trails-from-zero",
@@ -256,5 +250,11 @@
     "resumen": "Vampire Party es un nuevo spin-off de Vampire Survivors desarrollado por poncle. Se trata de un juego multijugador local de estilo festivo que rinde homenaje al título de PS1 Poy Poy.",
     "enlace": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
     "fecha": "2026-12-20T02:31:16+00:00"
+  },
+  {
+    "titulo": "Moonblade: The Goddess of the Abyss es un metroidvania con estética de Nintendo 3DS",
+    "resumen": "Moonblade: The Goddess of the Abyss es un metroidvania ambientado en una Tierra hueca y ocultada durante 20.000 años, que destaca por su estética visual inspirada en Nintendo 3DS.",
+    "enlace": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+    "fecha": "2026-12-20T03:33:27+00:00"
   }
 ]
