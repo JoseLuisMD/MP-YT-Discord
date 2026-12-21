@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Metal Gear Solid 1 alcanza los 60 fps gracias a un nuevo parche de los fans",
-    "resumen": "El mod MGSM2Fix en su versión 4.0 permite que la versión de Metal Gear Solid 1 en la Master Collection funcione a 60 fps e incluye mejoras como HUD panorámico y correcciones.",
-    "enlace": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-    "fecha": "2026-12-19T18:31:19+00:00"
-  },
-  {
     "titulo": "Cómo uno de los primeros servicios de juego online compró a un famoso desarrollador japonés",
     "resumen": "La historia de Dwango repasa los orígenes de este pionero servicio de internet de los noventa y su evolución hasta convertirse en una gran empresa en Japón.",
     "enlace": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
@@ -256,5 +250,11 @@
     "resumen": "Xbox ha anunciado un acuerdo con Skydance para desarrollar nuevas adaptaciones cinematográficas y televisivas de sus franquicias.",
     "enlace": "https://www.eurogamer.es/skydance-adaptara-halo-al-cine-y-warcraft-a-serie-de-television",
     "fecha": "2026-12-21T18:31:24+00:00"
+  },
+  {
+    "titulo": "SEGA convirtió a Mickey Mouse en una estrella de los videojuegos con una aventura que sigue enamorando 35 años después",
+    "resumen": "Estrenado en 1990 por SEGA, Castle of Illusion Starring Mickey Mouse se convirtió en un clásico de las plataformas y un referente de los juegos de Disney.",
+    "enlace": "https://www.3djuegos.com/juegos/castle-of-illusion-starring-mickey-mouse/noticias/sega-convirtio-a-mickey-mouse-estrella-videojuegos-aventura-que-sigue-enamorando-35-anos-despues",
+    "fecha": "2026-12-21T19:31:15+00:00"
   }
 ]
