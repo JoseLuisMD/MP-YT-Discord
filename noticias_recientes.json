@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Mi lista navideña de MMOs de ensueño que probablemente nunca se harán realidad",
-    "resumen": "Un repaso al género de los MMOs y a los títulos ideales que al autor le encantaría ver convertidos en realidad a pesar de la difícil situación actual de la industria.",
-    "enlace": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-    "fecha": "2026-12-19T16:31:21+00:00"
-  },
-  {
     "titulo": "Metal Gear Solid 1 alcanza los 60 fps gracias a un nuevo parche de los fans",
     "resumen": "El mod MGSM2Fix en su versión 4.0 permite que la versión de Metal Gear Solid 1 en la Master Collection funcione a 60 fps e incluye mejoras como HUD panorámico y correcciones.",
     "enlace": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
@@ -256,5 +250,11 @@
     "resumen": "Towers of Babble combina la jugabilidad de StarCraft con mecánicas de palabras en un tablero estilo Scrabble, convirtiéndose en un éxito sorpresa de estrategia y defensa de torres.",
     "enlace": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
     "fecha": "2026-12-21T16:31:42+00:00"
+  },
+  {
+    "titulo": "Skydance adaptará Halo al cine y Warcraft a serie de televisión",
+    "resumen": "Xbox ha anunciado un acuerdo con Skydance para desarrollar nuevas adaptaciones cinematográficas y televisivas de sus franquicias.",
+    "enlace": "https://www.eurogamer.es/skydance-adaptara-halo-al-cine-y-warcraft-a-serie-de-television",
+    "fecha": "2026-12-21T18:31:24+00:00"
   }
 ]
