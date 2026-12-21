@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "CD Projekt responde sobre Lady Gaga en The Witcher 4: 'El personaje siempre es lo primero'",
-    "resumen": "CD Projekt RED defiende que el fichaje de Lady Gaga como Aurelia en The Witcher 4 prioriza la historia y el personaje frente al reclamo publicitario.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026353007/cd-projekt-responde-sobre-lady-gaga-en-the-witcher-4-el-personaje-siempre-es-lo-primero/",
-    "fecha": "2026-12-19T13:31:14+00:00"
-  },
-  {
     "titulo": "El director de Doom cree que la saga aún tiene potencial",
     "resumen": "El director Hugo Martin afirma que id Software tiene varias ideas nuevas para futuros juegos de Doom utilizando su actual enfoque de diseño.",
     "enlace": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
@@ -256,5 +250,11 @@
     "resumen": "Un exdesarrollador de Metroid Prime critica que Nintendo y la industria actual hayan cambiado el diseño mecánico meticuloso por los mundos abiertos y la libertad del jugador.",
     "enlace": "https://vandal.elespanol.com/noticia/2026355020/un-exdesarrollador-de-nintendo-lamenta-el-cambio-de-filosofia-en-el-diseno-de-los-juegos-de-la-compania/",
     "fecha": "2026-12-21T13:31:22+00:00"
+  },
+  {
+    "titulo": "Un extrabajador de Nintendo alerta del cambio de filosofía de la compañía: \"La escala es el mayor destructor de los videojuegos\"",
+    "resumen": "Antiguos desarrolladores de Metroid Prime critican la tendencia actual hacia los mundos abiertos masivos y defienden el diseño minimalista de clásicos como The Legend of Zelda: Ocarina of Time.",
+    "enlace": "https://www.vidaextra.com/aventura-plataformas/extrabajador-nintendo-alerta-cambio-filosofia-compania-escala-mayor-destructor-videojuegos",
+    "fecha": "2026-12-21T14:31:28+00:00"
   }
 ]
