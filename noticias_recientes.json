@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Coinflict es un RPG roguelite inspirado en Pokémon donde el dinero es tu propia salud",
-    "resumen": "Anuncian Coinflict, un RPG roguelite inspirado en Pokémon donde cada moneda representa la salud del jugador y hay que gastar dinero para progresar.",
-    "enlace": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-    "fecha": "2026-12-20T00:31:16+00:00"
-  },
-  {
     "titulo": "Los requisitos recomendados de Persona 4 Revival sorprenden por su exigencia",
     "resumen": "Se han publicado en Steam los requisitos de sistema de Persona 4 Revival, destacando unos componentes recomendados elevados a pesar de tratarse de la nueva versión de un título de PlayStation 2.",
     "enlace": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
@@ -256,5 +250,11 @@
     "resumen": "Hablamos con los creadores de Lost Order para PC y móviles sobre su transformación en un RPG por turnos tradicional y el desarrollo de su compleja historia.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/asi-es-lost-order-nueva-gran-apuesta-rol-japones-hablamos-con-sus-creadores_7076150_0.html",
     "fecha": "2026-12-22T00:31:25+00:00"
+  },
+  {
+    "titulo": "\"No siempre será así\". Los creadores de WoW Forever quieren tranquilizar a la comunidad tras el caos provocado por sus actualizaciones",
+    "resumen": "Blizzard ha asegurado que la gran frecuencia e intensidad de los recientes parches en WoW Forever no serán la norma habitual, tras las quejas de los jugadores veteranos por los continuos cambios.",
+    "enlace": "https://www.3djuegos.com/juegos/world-of-warcraft-forever/noticias/no-siempre-sera-asi-creadores-wow-forever-quieren-tranquilizar-a-comunidad-caos-provocado-sus-actualizaciones",
+    "fecha": "2026-12-22T01:31:17+00:00"
   }
 ]
