@@ -75,8 +75,8 @@ PROYECTOS = {
                 "mensajeMiembros": "¡Nuevo vídeo para miembros en el canal!",
             },
             "UCngXjqgH_-42BgtegyzI_-A": {
-                "mensaje": "¡Nuevo vídeo en el canal secundario!",
-                "mensajeMiembros": "¡Nuevo vídeo para miembros en el canal secundario!",
+                "mensaje": "¡Nuevo vídeo en el canal de Age of Empires 4!",
+                "mensajeMiembros": "¡Nuevo vídeo para miembros en el canal de Age of Empires 4!",
             },
             "UC4MGzV7ahAN1khnzdjp3rkw": {
                 "mensaje": "¡Nuevo vídeo en el canal de WarCraft 3!",
@@ -85,6 +85,10 @@ PROYECTOS = {
             "UCuFAQV53-7gowUauWCWQmNA": {
                 "mensaje": "¡Nuevo vídeo en el canal de Dawn of War IV!",
                 "mensajeMiembros": "¡Nuevo vídeo para miembros en el canal de Dawn of War IV!",
+            },
+            "UCC-cMKsqEx3UdHKrwnlhsJQ": {
+                "mensaje": "¡Nuevo vídeo en el canal de StarCraft 2!",
+                "mensajeMiembros": "¡Nuevo vídeo para miembros en el canal de StarCraft 2!",
             },
         },
     },
