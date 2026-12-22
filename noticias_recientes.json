@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Cyberpunk 2077 sigue rompiendo techos en PC: ya puedes instalar un mod que añade NVIDIA Reflex 2",
-    "resumen": "Un mod creado por la comunidad añade NVIDIA Reflex 2 a Cyberpunk 2077 en PC. Esta herramienta reduce la latencia al desplazar cada fotograma para lograr un apuntado más inmediato.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026353005/cyberpunk-2077-sigue-rompiendo-techos-en-pc-ya-puedes-instalar-un-mod-que-anade-nvidia-reflex-2/",
-    "fecha": "2026-12-20T06:33:31+00:00"
-  },
-  {
     "titulo": "Mario ya saltaba dentro de los cuadros cuando aún faltaban años para que existiese Super Mario 64, pero lo hizo para vender muebles a lo Ikea",
     "resumen": "En 1986, un año después del lanzamiento del primer Super Mario, un anuncio de televisión japonés mostró al fontanero atravesando un cuadro para promocionar muebles infantiles.",
     "enlace": "https://www.3djuegos.com/juegos/super-mario-bros/noticias/mario-saltaba-dentro-cuadros-cuando-faltaban-anos-existiese-super-mario-64-hizo-para-vender-muebles-a-ikea",
@@ -256,5 +250,11 @@
     "resumen": "Square Enix detalla las novedades del modo Guerra, presenta a cuatro grandes enemigos y muestra imágenes del remake Romancing SaGa 3: Destinies United.",
     "enlace": "https://vandal.elespanol.com/noticia/2026355033/el-remake-de-romancing-saga-3-muestra-sus-espectaculares-batallas-multitudinarias-y-seis-nuevos-companeros/",
     "fecha": "2026-12-22T06:31:21+00:00"
+  },
+  {
+    "titulo": "El número del Gordo de la Lotería de Navidad es pura suerte y los videojuegos no pueden emularla con su falso algoritmo",
+    "resumen": "Los videojuegos intentan simular la suerte mediante algoritmos, pero esta no deja de ser un concepto artificial distinto al azar real.",
+    "enlace": "https://www.vidaextra.com/cultura/numero-gordo-loteria-navidad-pura-suerte-videojuegos-no-pueden-emularla-su-falso-algoritmo",
+    "fecha": "2026-12-22T07:31:26+00:00"
   }
 ]
