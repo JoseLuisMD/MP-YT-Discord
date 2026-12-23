@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "¿Cuál es tu canción de videojuegos favorita de 2026?",
-    "resumen": "PC Gamer reflexiona sobre las mejores bandas sonoras de videojuegos lanzadas en 2026 y pregunta a los jugadores cuáles son sus temas musicales favoritos del año.",
-    "enlace": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-    "fecha": "2026-12-21T00:31:27+00:00"
-  },
-  {
     "titulo": "Nighthawks es un RPG de vampiros centrado en misiones memorables",
     "resumen": "Un redactor de PC Gamer destaca Nighthawks, un RPG de texto sobre vampiros que ofrece más de 30 horas de juego explorando facciones y conflictos en una sociedad que acaba de descubrir a los no…",
     "enlace": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
@@ -250,5 +244,11 @@
     "resumen": "Los desarrolladores de World of Warcraft aclaran que las constantes actualizaciones de equilibrio recientes no se convertirán en la norma habitual en el futuro.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
     "fecha": "2026-12-23T00:31:27+00:00"
+  },
+  {
+    "titulo": "Schnudergoof combina dibujos de los 2000 e internet con secretos demoníacos",
+    "resumen": "Schnudergoof es un juego ambientado en la estética de internet de los años 2000 donde el jugador descubre un teléfono con secretos demoníacos y debe devorar a un dios.",
+    "enlace": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+    "fecha": "2026-12-23T01:31:14+00:00"
   }
 ]

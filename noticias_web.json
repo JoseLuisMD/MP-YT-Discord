@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Schnudergoof combina dibujos de los 2000 e internet con secretos demoníacos",
+    "resumen": "Schnudergoof es un juego ambientado en la estética de internet de los años 2000 donde el jugador descubre un teléfono con secretos demoníacos y debe devorar a un dios.",
+    "enlace": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+    "imagen": "https://assetsio.gnwcdn.com/schnudergoof.jpg?width=690&quality=85&format=jpg",
+    "fuente": "Rock Paper Shotgun",
+    "idioma": "en",
+    "fecha": "2026-12-23T01:31:14+00:00"
+  },
+  {
     "titulo": "Los rápidos cambios de equilibrio en World of Warcraft no serán la norma",
     "resumen": "Los desarrolladores de World of Warcraft aclaran que las constantes actualizaciones de equilibrio recientes no se convertirán en la norma habitual en el futuro.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
@@ -259,14 +268,5 @@
     "fuente": "VidaExtra",
     "idioma": "es",
     "fecha": "2026-12-21T14:31:28+00:00"
-  },
-  {
-    "titulo": "Un exdesarrollador de Nintendo lamenta el cambio de filosofía en el diseño de los juegos de la compañía",
-    "resumen": "Un exdesarrollador de Metroid Prime critica que Nintendo y la industria actual hayan cambiado el diseño mecánico meticuloso por los mundos abiertos y la libertad del jugador.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026355020/un-exdesarrollador-de-nintendo-lamenta-el-cambio-de-filosofia-en-el-diseno-de-los-juegos-de-la-compania/",
-    "imagen": "https://media.vandal.net/m/12-2026/21/202612211310226_1.jpg",
-    "fuente": "Vandal",
-    "idioma": "es",
-    "fecha": "2026-12-21T13:31:22+00:00"
   }
 ]
