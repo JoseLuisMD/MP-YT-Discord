@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "El remake de Romancing SaGa 3 muestra sus espectaculares batallas multitudinarias y seis nuevos compañeros",
-    "resumen": "Square Enix detalla las novedades del modo Guerra, presenta a cuatro grandes enemigos y muestra imágenes del remake Romancing SaGa 3: Destinies United.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026355033/el-remake-de-romancing-saga-3-muestra-sus-espectaculares-batallas-multitudinarias-y-seis-nuevos-companeros/",
-    "fecha": "2026-12-22T06:31:21+00:00"
-  },
-  {
     "titulo": "El número del Gordo de la Lotería de Navidad es pura suerte y los videojuegos no pueden emularla con su falso algoritmo",
     "resumen": "Los videojuegos intentan simular la suerte mediante algoritmos, pero esta no deja de ser un concepto artificial distinto al azar real.",
     "enlace": "https://www.vidaextra.com/cultura/numero-gordo-loteria-navidad-pura-suerte-videojuegos-no-pueden-emularla-su-falso-algoritmo",
@@ -244,5 +238,11 @@
     "resumen": "En 1991, SEGA lanzó QuackShot protagonizado por el Pato Donald. Dirigido por Emiko Yamamoto, el juego se inspiró en los cómics de Carl Barks y en las películas de Indiana Jones.",
     "enlace": "https://www.3djuegos.com/retro-gaming/noticias/hace-35-anos-disney-nos-regalo-aventura-que-escondia-mucho-que-simple-juego-plataformas",
     "fecha": "2026-12-24T06:31:21+00:00"
+  },
+  {
+    "titulo": "Capcom elimina el polémico Denuvo de Resident Evil Requiem diez meses después de su lanzamiento",
+    "resumen": "Capcom ha retirado el sistema antipiratería Denuvo de la versión para PC de Resident Evil Requiem diez meses después de su estreno. La medida coincide con las rebajas de Steam y el anuncio de su…",
+    "enlace": "https://vandal.elespanol.com/noticia/2026358001/capcom-elimina-el-polemico-denuvo-de-resident-evil-requiem-diez-meses-despues-de-su-lanzamiento/",
+    "fecha": "2026-12-24T07:31:13+00:00"
   }
 ]
