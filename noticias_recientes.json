@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Había leído que la demo de Stranger Than Heaven era un drama. La he jugado y ahora entiendo porqué lo dicen",
-    "resumen": "La demo de Stranger Than Heaven genera inquietud debido a fallos de sincronización sonora, un doblaje limitado y problemas de iluminación a pocos meses de su lanzamiento.",
-    "enlace": "https://www.vidaextra.com/rpg/habia-leido-que-demo-stranger-than-heaven-he-jugado-ahora-entiendo-porque-dicen",
-    "fecha": "2026-12-22T23:31:19+00:00"
-  },
-  {
     "titulo": "Los rápidos cambios de equilibrio en World of Warcraft no serán la norma",
     "resumen": "Los desarrolladores de World of Warcraft aclaran que las constantes actualizaciones de equilibrio recientes no se convertirán en la norma habitual en el futuro.",
     "enlace": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
@@ -250,5 +244,11 @@
     "resumen": "Este artículo recopila videojuegos ambientados en Navidad o con temática navideña que abordan historias completamente diferentes, destacando títulos como Die Hard.",
     "enlace": "https://gameinformer.com/feature/2026/12/24/the-top-10-christmas-games-that-arent-actually-about-christmas",
     "fecha": "2026-12-24T23:31:10+00:00"
+  },
+  {
+    "titulo": "Hace 30 años, SEGA regaló una demo que se transformaba en un juego navideño cuando llegaba diciembre",
+    "resumen": "Christmas NiGHTS into Dreams fue una aventura navideña de SEGA lanzada en 1996 para SEGA Saturn que cambiaba su contenido según la fecha gracias al reloj interno de la consola.",
+    "enlace": "https://www.3djuegos.com/retro-gaming/noticias/hace-30-anos-sega-regalo-demo-que-se-transformaba-juego-navideno-cuando-llegaba-diciembre",
+    "fecha": "2026-12-25T00:31:22+00:00"
   }
 ]
