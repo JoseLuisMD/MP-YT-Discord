@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "The Legend Of Zelda confirma sus ventas globales: supera los 163 millones de copias",
-    "resumen": "Nintendo ha revelado que la saga The Legend Of Zelda supera los 163 millones de copias vendidas a nivel global, coincidiendo con el estreno de su primer tráiler cinematográfico.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026357012/the-legend-of-zelda-confirma-sus-ventas-globales-supera-los-163-millones-de-copias/",
-    "fecha": "2026-12-24T01:31:44+00:00"
-  },
-  {
     "titulo": "2026 termina y seguimos sin rastro del \"súperjuego hecho con IA generativa\" que Elon Musk prometió para finales de año",
     "resumen": "A pocos días de finalizar el plazo anunciado por Elon Musk, no hay noticias sobre el gran videojuego desarrollado con inteligencia artificial por su compañía xAI.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/2026-termina-seguimos-sin-rastro-superjuego-hecho-con-ia-generativa-que-elon-musk-prometio-para-finales-ano_7077371_0.html",
@@ -256,5 +250,11 @@
     "resumen": "La presencia de la inteligencia artificial en los videojuegos resulta cada vez más difícil de evitar. Paradox Interactive ha revelado su uso masivo en desarrollo, programación, arte y redacción.",
     "enlace": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
     "fecha": "2026-12-26T01:31:17+00:00"
+  },
+  {
+    "titulo": "Un modder ha fabricado la XBOX portátil que muchos esperaban de Microsoft. Es una Series S con la que se puede jugar a GTA 6",
+    "resumen": "Un usuario de Reddit ha fabricado una Xbox Series S portátil modificando la placa base original e integrando una pantalla AMOLED de 7 pulgadas a 1080p.",
+    "enlace": "https://www.3djuegos.com/xbox-series-xs/noticias/modder-ha-fabricado-xbox-portatil-que-muchos-esperaban-microsoft-series-s-que-se-puede-jugar-a-gta-6",
+    "fecha": "2026-12-26T02:31:13+00:00"
   }
 ]
