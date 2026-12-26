@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "¡El equipo de VidaExtra os desea que paséis una feliz Navidad y unas felices fiestas!",
-    "resumen": "El equipo de VidaExtra celebra la Navidad repasando los momentos más destacados del año en la industria del videojuego y recordando a los profesionales afectados por los despidos.",
-    "enlace": "https://www.vidaextra.com/vidaextra/equipo-vidaextra-os-desea-que-paseis-feliz-navidad-unas-felices-fiestas-1",
-    "fecha": "2026-12-24T21:31:32+00:00"
-  },
-  {
     "titulo": "Los 10 mejores juegos navideños que en realidad no tratan sobre Navidad",
     "resumen": "Este artículo recopila videojuegos ambientados en Navidad o con temática navideña que abordan historias completamente diferentes, destacando títulos como Die Hard.",
     "enlace": "https://gameinformer.com/feature/2026/12/24/the-top-10-christmas-games-that-arent-actually-about-christmas",
@@ -256,5 +250,11 @@
     "resumen": "Se encuentran disponibles seis destacados videojuegos en formato físico para PS4 y PS5 por un precio igual o inferior a 20 euros por unidad, incluyendo títulos como Elden Ring.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/6-juegos-ps4-ps5-muy-buenos-formato-fisico-por-20-euros-menos-cada-uno_7077817_0.html",
     "fecha": "2026-12-26T21:31:17+00:00"
+  },
+  {
+    "titulo": "Los 10 mejores juegos de 2026 para la redacción de Hobby Consolas",
+    "resumen": "La redacción de Hobby Consolas recopila los diez mejores videojuegos de 2026 votados por sus miembros para diferentes plataformas. El listado incluye grandes lanzamientos y sorpresas del año.",
+    "enlace": "https://www.hobbyconsolas.com/videojuegos/los-10-mejores-juegos-2026-para-redaccion-hobby-consolas_7076802_0.html",
+    "fecha": "2026-12-26T23:31:32+00:00"
   }
 ]
