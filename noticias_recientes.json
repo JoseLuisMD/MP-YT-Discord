@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Disfruta de un concierto de una hora de Ace Combat con su aclamada banda sonora",
-    "resumen": "Ya está disponible la grabación completa del Ace Combat Live Music Fest 2026. El concierto incluye temas clásicos de la saga y canciones de Ace Combat 8: Wings of Theve.",
-    "enlace": "https://gameinformer.com/2026/12/24/check-out-this-hour-long-ace-combat-concert-showing-off-one-of-the-years-best",
-    "fecha": "2026-12-24T19:31:22+00:00"
-  },
-  {
     "titulo": "40 años después, el final de la película anime de Super Mario Bros. sigue sorprendiendo como el primer día: así fue como ''friendzonearon'' a Mario",
     "resumen": "La pelicula anime de Super Mario Bros. de 1986 cuenta con un final inesperado donde la princesa Peach rechaza al fontanero tras ser rescatada.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/40-anos-despues-final-pelicula-anime-super-mario-bros-sigue-sorprendiendo-como-primer-dia-asi-fue-como-friendzonearon-mario_7077553_0.html",
@@ -256,5 +250,11 @@
     "resumen": "El experto en FPS Morgan Park repasa sus diez juegos favoritos del año, destacando sorpresas como la expansión de Doom: The Dark Ages y la llegada de Metal Gear Solid 4 a PC.",
     "enlace": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
     "fecha": "2026-12-26T19:31:29+00:00"
+  },
+  {
+    "titulo": "Jak X: Combat Racing ya está disponible en PC gracias a un port no oficial",
+    "resumen": "El juego Jak X: Combat Racing cuenta ahora con una versión beta jugable para PC desarrollada por la comunidad a través del proyecto OpenGOAL.",
+    "enlace": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+    "fecha": "2026-12-26T20:31:19+00:00"
   }
 ]
