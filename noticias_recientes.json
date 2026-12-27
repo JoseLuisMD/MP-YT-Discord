@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Creadores de Doom, Duke Nukem y otros comparten sus recuerdos navideños de PC",
-    "resumen": "Varios creadores de videojuegos comparten sus recuerdos navideños más entrañables relacionados con el juego en PC en una entrevista especial festiva.",
-    "enlace": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-    "fecha": "2026-12-25T16:31:33+00:00"
-  },
-  {
     "titulo": "Un productor de Capcom desvela el ''secreto'' que explica el gran momento que atraviesa la compañía, y Pragmata es el mejor ejemplo posible",
     "resumen": "Un productor de Capcom revela que el riguroso control de calidad y las exhaustivas sesiones de prueba son la clave del gran momento que atraviesa la compañía.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/un-productor-capcom-desvela-secreto-que-explica-gran-momento-que-atraviesa-compania-pragmata-es-mejor-ejemplo-posible_7077589_0.html",
@@ -256,5 +250,11 @@
     "resumen": "Un informe revela los videojuegos más vendidos de 2026. GTA 6 lidera el ranking con cifras récord, seguido por el éxito independiente japonés Meccha Chameleon.",
     "enlace": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
     "fecha": "2026-12-27T16:31:18+00:00"
+  },
+  {
+    "titulo": "Los 25 juegos más esperados de 2027. Desde el regreso de The Witcher 3 al primer juego original de FromSoftware tras Elden Ring",
+    "resumen": "La redacción de 3DJuegos selecciona los 25 títulos más esperados que llegarán a lo largo del año 2027, incluyendo remakes y grandes novedades.",
+    "enlace": "https://www.3djuegos.com/ranking-tops/noticias/25-juegos-esperados-2027-regreso-the-witcher-3-al-primer-juego-original-fromsoftware-elden-ring",
+    "fecha": "2026-12-27T18:31:16+00:00"
   }
 ]
