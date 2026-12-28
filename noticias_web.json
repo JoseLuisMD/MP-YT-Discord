@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Con la RAM por las nubes, Microsoft quiere que los juegos de Steam arranquen más rápido en tu PC actual",
+    "resumen": "Microsoft llevará en 2027 a Steam y Epic Games Store una tecnología para reducir los tiempos de carga en Windows 11 sin necesidad de cambiar de hardware.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/",
+    "imagen": "https://media.vandal.net/m/12-2026/10/202612101004427_1.jpg",
+    "fuente": "Vandal",
+    "idioma": "es",
+    "fecha": "2026-12-28T06:31:22+00:00"
+  },
+  {
     "titulo": "La historia de cómo el dinero de Nintendo acabó en un juego de PlayStation destinado a plantar cara al PC",
     "resumen": "Nintendo se asoció con la empresa Recruit para crear Marigul, una iniciativa que financió a pequeños estudios con dinero de Nintendo para desarrollar juegos innovadores.",
     "enlace": "https://www.3djuegos.com/playstation/noticias/historia-como-dinero-nintendo-acabo-juego-playstation-le-plantase-cara-al-pc",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-26T21:31:17+00:00"
-  },
-  {
-    "titulo": "Jak X: Combat Racing ya está disponible en PC gracias a un port no oficial",
-    "resumen": "El juego Jak X: Combat Racing cuenta ahora con una versión beta jugable para PC desarrollada por la comunidad a través del proyecto OpenGOAL.",
-    "enlace": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-    "imagen": "https://cdn.mos.cms.futurecdn.net/PEgvFJKn7TpFp7pZin7suR-1920-80.jpg",
-    "fuente": "PC Gamer",
-    "idioma": "en",
-    "fecha": "2026-12-26T20:31:19+00:00"
   }
 ]
