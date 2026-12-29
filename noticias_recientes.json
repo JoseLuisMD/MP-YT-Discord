@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
-    "resumen": "Electronic Arts explora llevar su sistema antitrampas Javelin a SteamOS y plataformas ARM64, lo que facilitaría jugar a sus títulos en Linux.",
-    "enlace": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
-    "fecha": "2026-12-27T03:31:17+00:00"
-  },
-  {
     "titulo": "Los 26 del 26: Queen's Domain, la joya oculta que todo fan de la fantasía oscura debería descubrir",
     "resumen": "Queen's Domain es un exigente homenaje a King's Field con estética retro desarrollado por Freshly Baked Games y Future Friends Games que pasó desapercibido en su lanzamiento.",
     "enlace": "https://vandal.elespanol.com/noticia/2026360005/los-26-del-26-queens-domain-la-joya-oculta-que-todo-fan-de-la-fantasia-oscura-deberia-descubrir/",
@@ -256,5 +250,11 @@
     "resumen": "Shawn Layden, antiguo presidente de PlayStation en EE. UU., afirma que desea que XBOX recupere su mejor versión por el bien de la propia Sony, destacando la importancia de una sana rivalidad.",
     "enlace": "https://www.3djuegos.com/ps5/noticias/espero-verdad-que-xbox-recupere-su-chispa-pide-expresidente-playstation-hace-bien-propia-sony",
     "fecha": "2026-12-29T03:31:19+00:00"
+  },
+  {
+    "titulo": "El RPG revelación del año alcanza un nuevo hito de jugadores en Steam dos meses después de su estreno",
+    "resumen": "El RPG Queen's Domain de Freshly Baked Games ha alcanzado un récord de 12.422 jugadores simultáneos en Steam dos meses después de su lanzamiento, acumulando un 96 % de reseñas positivas.",
+    "enlace": "https://vandal.elespanol.com/noticia/2026362004/el-rpg-revelacion-del-ano-alcanza-un-nuevo-hito-de-jugadores-en-steam-dos-meses-despues-de-su-estreno/",
+    "fecha": "2026-12-29T04:31:13+00:00"
   }
 ]
