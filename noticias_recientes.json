@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La historia de cómo el dinero de Nintendo acabó en un juego de PlayStation destinado a plantar cara al PC",
-    "resumen": "Nintendo se asoció con la empresa Recruit para crear Marigul, una iniciativa que financió a pequeños estudios con dinero de Nintendo para desarrollar juegos innovadores.",
-    "enlace": "https://www.3djuegos.com/playstation/noticias/historia-como-dinero-nintendo-acabo-juego-playstation-le-plantase-cara-al-pc",
-    "fecha": "2026-12-28T05:31:34+00:00"
-  },
-  {
     "titulo": "Con la RAM por las nubes, Microsoft quiere que los juegos de Steam arranquen más rápido en tu PC actual",
     "resumen": "Microsoft llevará en 2027 a Steam y Epic Games Store una tecnología para reducir los tiempos de carga en Windows 11 sin necesidad de cambiar de hardware.",
     "enlace": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/",
@@ -256,5 +250,11 @@
     "resumen": "Electronic Arts creó una edición especial de PS2 con forma de BMW M3 para la Games Convention de 2006, destacando por su diseño inspirado en Need for Speed Most Wanted.",
     "enlace": "https://www.3djuegos.com/ps2/noticias/todas-tonterias-que-le-pusimos-a-nuestra-ps2-epoca-tuning-pocas-tenian-sentido-como-llave-contacto",
     "fecha": "2026-12-30T05:31:28+00:00"
+  },
+  {
+    "titulo": "El videojuego y el arte invisible de no tratar al jugador como un idiota",
+    "resumen": "Los tutoriales intrusivos rompen el ritmo de juego y provocan intoxicación informativa. Es necesario un diseño más refinado que respete al jugador.",
+    "enlace": "https://www.3djuegos.com/pc/noticias/videojuego-arte-invisible-no-tratar-al-jugador-como-idiota",
+    "fecha": "2026-12-30T06:31:18+00:00"
   }
 ]
