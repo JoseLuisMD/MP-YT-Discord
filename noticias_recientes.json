@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Final Fantasy VII Rebirth tendrá un modo cooperativo gracias a un nuevo y prometedor mod",
-    "resumen": "Un modder desarrolla un mod para jugar a Final Fantasy VII Rebirth en cooperativo online con salas de hasta nueve jugadores, progreso compartido y exploración libre.",
-    "enlace": "https://vandal.elespanol.com/noticia/2026364013/final-fantasy-vii-rebirth-tendra-un-modo-cooperativo-gracias-a-un-nuevo-y-prometedor-mod/",
-    "fecha": "2026-12-30T13:31:23+00:00"
-  },
-  {
     "titulo": "El productor de Resident Evil Requiem quiere abordar las historias de más personajes de la saga y \"poder realzar aún más el atractivo de la serie en el futuro\"",
     "resumen": "Capcom busca equilibrar la nostalgia de los fans veteranos con la atracción de nuevos jugadores en la saga Resident Evil, explorando las tramas de diversos personajes en el futuro.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/productor-resident-evil-requiem-quiere-abordar-las-historias-mas-personajes-saga-poder-realzar-aun-mas-atractivo-serie-futuro_7078971_0.html",
@@ -256,5 +250,11 @@
     "resumen": "Varios estudios prefieren seguir usando sus propios motores gráficos en lugar de depender de Unreal Engine 5 y de Epic Games.",
     "enlace": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
     "fecha": "2027-01-01T13:31:12+00:00"
+  },
+  {
+    "titulo": "EverQuest Legends y WoW: Forever conquistan a un detractor de los MMO gracias a la esencia de los MUD",
+    "resumen": "La resurrección de las versiones clásicas de EverQuest y World of Warcraft ha cautivado a un jugador tradicionalmente reacio a los MMO al recuperar mecánicas orgánicas y pausadas inspiradas en los…",
+    "enlace": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+    "fecha": "2027-01-01T14:31:13+00:00"
   }
 ]
