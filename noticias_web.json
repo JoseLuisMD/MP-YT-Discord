@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "Todo lo que sabemos de Project Helix, la nueva Xbox: fecha de lanzamiento, precio, especificaciones, juegos...",
+    "resumen": "Microsoft prepara Project Helix, su nueva consola cuyo lanzamiento se prevé para 2028. El hardware busca romper la barrera entre consola y PC.",
+    "enlace": "https://vandal.elespanol.com/noticia/2027001003/todo-lo-que-sabemos-de-project-helix-la-nueva-xbox-fecha-de-lanzamiento-precio-especificaciones-juegos/",
+    "imagen": "https://media.vandal.net/m/12-2026/29/2026122915533534_1.jpg",
+    "fuente": "Vandal",
+    "idioma": "es",
+    "fecha": "2027-01-01T23:35:49+00:00"
+  },
+  {
     "titulo": "Todos los juegos de Nintendo Switch 2 lanzados en Tarjeta Llave, o Game-Key Card, hasta la fecha (diciembre de 2026)",
     "resumen": "Las Game-Key Cards de Nintendo Switch 2 combinan la reventa física con la descarga digital. Aunque no convencen a los coleccionistas, cada vez más editores las utilizan.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/todos-juegos-nintendo-switch-2-lanzados-tarjeta-llave-game-key-card-confirmados-1453958_6887936_0.html",
@@ -259,14 +268,5 @@
     "fuente": "VidaExtra",
     "idioma": "es",
     "fecha": "2026-12-31T13:31:21+00:00"
-  },
-  {
-    "titulo": "La comunidad speedrunner tampoco escapa de la IA y, tras superar Super Mario Bros en un minuto con su ayuda, ya piensan en crear una categoría nueva",
-    "resumen": "El programador Mikola Lysenko ha utilizado la inteligencia artificial para completar Super Mario Bros. en 56,8 segundos mediante la explotación de un error de memoria del juego.",
-    "enlace": "https://www.hobbyconsolas.com/videojuegos/comunidad-speedrunner-tampoco-escapa-ia-tras-superar-super-mario-bros-un-minuto-con-su-ayuda-ya-piensan-crear-una-categoria-nueva_7079384_0.html",
-    "imagen": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/31/6b36202906c304-64873081.jpeg",
-    "fuente": "Hobby Consolas",
-    "idioma": "es",
-    "fecha": "2026-12-31T11:31:20+00:00"
   }
 ]
