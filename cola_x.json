@@ -1,5 +1,15 @@
 [
   {
+    "id": "2799de5e4384",
+    "tipo": "noticia",
+    "proyecto": "mundospixelados",
+    "titulo": "Calendario de lanzamientos de videojuegos de 2027",
+    "enlace": "https://gameinformer.com/2027",
+    "imagen": "https://static.gameinformer.com/sites/default/files/2026/06/15/c3d8caab/ffviirevelation2027.jpg",
+    "fecha": "2027-01-01T20:31:13+00:00",
+    "texto": "Se publica un calendario actualizado con los próximos lanzamientos de videojuegos previstos para 2027 en diversas plataformas.\n\n🗒️ Game Informer\n\n#videojuegos #lanzamientos #pc #consolas #gaming\n\nhttps://gameinformer.com/2027"
+  },
+  {
     "id": "f8f93a1593b8",
     "tipo": "noticia",
     "proyecto": "mundospixelados",
@@ -528,16 +538,6 @@
     "imagen": "https://media.vandal.net/m/12-2026/30/2026123010355278_1.jpg",
     "fecha": "2026-12-30T11:31:18+00:00",
     "texto": "La PlayStation Store se ha actualizado con nuevas rebajas semanales en España para los juegos de PS4 y PS5 correspondientes a la semana del 30 de diciembre de 2026.\n\n🗒️ Vandal\n\n#PSStore #PS4 #PS5 #OfertasJuegos #PlayStation\n\nhttps://vandal.elespanol.com/noticia/2026364008/las-mejores-ofertas-de-ps4-y-ps5-en-la-ps-store-de-esta-semana-30122026/"
-  },
-  {
-    "id": "09008a9c905f",
-    "tipo": "noticia",
-    "proyecto": "mundospixelados",
-    "titulo": "Steam lo confirma: estos son los juegos más vendidos de 2026 en su tienda",
-    "enlace": "https://vandal.elespanol.com/noticia/2026364007/steam-lo-confirma-estos-son-los-juegos-mas-vendidos-de-2026-en-su-tienda/",
-    "imagen": "https://media.vandal.net/m/12-2026/30/2026123010291120_1.jpg",
-    "fecha": "2026-12-30T10:31:21+00:00",
-    "texto": "Valve ha publicado la lista con los juegos lanzados en 2026 que más ingresos han generado en Steam, divididos en cuatro categorías según sus ventas mundiales.\n\n📒 Vandal\n\n#Steam #Valve #Videojuegos #PCGaming #NoticiasJuegos\n\nhttps://vandal.elespanol.com/noticia/2026364007/steam-lo-confirma-estos-son-los-juegos-mas-vendidos-de-2026-en-su-tienda/"
   },
   {
     "id": "9312fd09d6dc",
