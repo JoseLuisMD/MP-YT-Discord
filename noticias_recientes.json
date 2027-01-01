@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "El panorama actual de los MMO tras la crisis del sector",
-    "resumen": "El sector de los MMO sigue sufriendo las consecuencias de la crisis vivida en 2025, marcada por cancelaciones, despidos y problemas en juegos destacados.",
-    "enlace": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-    "fecha": "2026-12-30T16:31:24+00:00"
-  },
-  {
     "titulo": "Solo 30 de los 100 juegos más vendidos en Steam en 2026 se lanzaron este año",
     "resumen": "La lista de más vendidos de Steam en 2026 muestra que solo 30 de los 100 mejores juegos por ingresos se lanzaron este año, consolidando la tendencia de jugar a títulos más antiguos.",
     "enlace": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year",
@@ -256,5 +250,11 @@
     "resumen": "El redactor Ted Litchfield comparte su lista personal con sus diez videojuegos favoritos jugados o disfrutados durante el año 2026.",
     "enlace": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
     "fecha": "2027-01-01T16:31:36+00:00"
+  },
+  {
+    "titulo": "Recuerdos y anécdotas de los creadores originales de Final Fantasy VII",
+    "resumen": "Los responsables del desarrollo original de Final Fantasy VII comparten sus primeros recuerdos sobre la creación del icónico título de Square Enix.",
+    "enlace": "https://gameinformer.com/exclusive/2027/01/01/final-fantasy-vii-blood-types-fatherhood-simpler-times-and-more-memories-from",
+    "fecha": "2027-01-01T18:31:10+00:00"
   }
 ]
