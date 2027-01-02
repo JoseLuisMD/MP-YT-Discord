@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "La comunidad speedrunner tampoco escapa de la IA y, tras superar Super Mario Bros en un minuto con su ayuda, ya piensan en crear una categoría nueva",
-    "resumen": "El programador Mikola Lysenko ha utilizado la inteligencia artificial para completar Super Mario Bros. en 56,8 segundos mediante la explotación de un error de memoria del juego.",
-    "enlace": "https://www.hobbyconsolas.com/videojuegos/comunidad-speedrunner-tampoco-escapa-ia-tras-superar-super-mario-bros-un-minuto-con-su-ayuda-ya-piensan-crear-una-categoria-nueva_7079384_0.html",
-    "fecha": "2026-12-31T11:31:20+00:00"
-  },
-  {
     "titulo": "39 años después, este roguelike que influyó a Diablo se sigue actualizando y alcanza la versión 5.0.1",
     "resumen": "El clásico roguelike NetHack, lanzado en 1987 y clave para el género, se actualiza a la versión 5.0.1 con más de 200 correcciones para múltiples plataformas.",
     "enlace": "https://www.vidaextra.com/rpg/39-anos-despues-este-roguelike-que-influyo-a-diablo-se-sigue-actualizando-alcanza-version-5-0-1",
@@ -256,5 +250,11 @@
     "resumen": "Dos desarrolladores explican las diferencias entre la industria del videojuego en España y Polonia, destacando la falta de recursos en el territorio español frente al crecimiento polaco.",
     "enlace": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
     "fecha": "2027-01-02T11:33:24+00:00"
+  },
+  {
+    "titulo": "El estudio de Tides of Annihilation dará fecha de estreno para el juego este mismo mes, asegura un representante",
+    "resumen": "Eclipse Glow Games anunciará a finales de este mes la fecha de lanzamiento de Tides of Annihilation para PC, PS5 y Xbox Series X|S, según un portavoz del estudio.",
+    "enlace": "https://www.hobbyconsolas.com/videojuegos/estudio-tides-of-annihilation-dara-fecha-estreno-para-juego-este-mismo-mes-asegura-un-representante_7079724_0.html",
+    "fecha": "2027-01-02T13:31:16+00:00"
   }
 ]
