@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+    "resumen": "Dos desarrolladores explican las diferencias entre la industria del videojuego en España y Polonia, destacando la falta de recursos en el territorio español frente al crecimiento polaco.",
+    "enlace": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+    "imagen": "https://i.blogs.es/99c3de/crisol/1024_2000.jpeg",
+    "fuente": "3DJuegos",
+    "idioma": "es",
+    "fecha": "2027-01-02T11:33:24+00:00"
+  },
+  {
     "titulo": "Más allá de los mejores juegos de 2026: otros 15 títulos que marcaron el año",
     "resumen": "Repaso a 15 videojuegos que dejaron huella en 2026 por su éxito, propuestas originales o el regreso de sagas queridas, complementando la lista de los mejor valorados.",
     "enlace": "https://vandal.elespanol.com/noticia/2027002006/mas-alla-de-los-mejores-juegos-de-2026-otros-15-titulos-que-marcaron-el-ano/",
@@ -259,14 +268,5 @@
     "fuente": "Vandal",
     "idioma": "es",
     "fecha": "2027-01-01T03:31:38+00:00"
-  },
-  {
-    "titulo": "El director de Kingdom Come ha creado un mundo abierto descomunal en solo tres semanas al que califica un \"AI Slop\", pero está entusiasmado",
-    "resumen": "Daniel Vavra, director de Kingdom Come: Deliverance, ha creado un mundo abierto de 64 kilómetros cuadrados en solitario usando inteligencia artificial y Unreal Engine 5.",
-    "enlace": "https://www.vidaextra.com/rpg/director-kingdom-come-ha-creado-mundo-abierto-descomunal-solo-tres-semanas-al-que-califica-ai-slop-esta-entusiasmado",
-    "imagen": "https://i.blogs.es/8080e6/kingdom-come-delivera/1024_2000.jpeg",
-    "fuente": "VidaExtra",
-    "idioma": "es",
-    "fecha": "2027-01-01T02:31:11+00:00"
   }
 ]

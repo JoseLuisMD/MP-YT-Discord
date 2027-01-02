@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Estos son los videojuegos más vendidos en Japón en 2026: Nintendo domina el podio",
-    "resumen": "Famitsu revela los videojuegos en formato físico más vendidos en Japón hasta diciembre de 2026. Nintendo lidera el top con títulos como Tomodachi Life y Rhythm Paradise Groove, mientras que GTA 6…",
-    "enlace": "https://vandal.elespanol.com/noticia/2026365008/estos-son-los-videojuegos-mas-vendidos-en-japon-en-2026-nintendo-domina-el-podio/",
-    "fecha": "2026-12-31T10:31:24+00:00"
-  },
-  {
     "titulo": "La comunidad speedrunner tampoco escapa de la IA y, tras superar Super Mario Bros en un minuto con su ayuda, ya piensan en crear una categoría nueva",
     "resumen": "El programador Mikola Lysenko ha utilizado la inteligencia artificial para completar Super Mario Bros. en 56,8 segundos mediante la explotación de un error de memoria del juego.",
     "enlace": "https://www.hobbyconsolas.com/videojuegos/comunidad-speedrunner-tampoco-escapa-ia-tras-superar-super-mario-bros-un-minuto-con-su-ayuda-ya-piensan-crear-una-categoria-nueva_7079384_0.html",
@@ -256,5 +250,11 @@
     "resumen": "Repaso a 15 videojuegos que dejaron huella en 2026 por su éxito, propuestas originales o el regreso de sagas queridas, complementando la lista de los mejor valorados.",
     "enlace": "https://vandal.elespanol.com/noticia/2027002006/mas-alla-de-los-mejores-juegos-de-2026-otros-15-titulos-que-marcaron-el-ano/",
     "fecha": "2027-01-02T10:31:19+00:00"
+  },
+  {
+    "titulo": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+    "resumen": "Dos desarrolladores explican las diferencias entre la industria del videojuego en España y Polonia, destacando la falta de recursos en el territorio español frente al crecimiento polaco.",
+    "enlace": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+    "fecha": "2027-01-02T11:33:24+00:00"
   }
 ]
