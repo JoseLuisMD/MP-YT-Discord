@@ -1,5 +1,14 @@
 [
   {
+    "titulo": "¿Tiene ya el sector del videojuego su propio D.B. Cooper? La persecucion a Cyberleek",
+    "resumen": "Han pasado cuatro meses desde las filtraciones masivas de Grand Theft Auto 6 y la persona tras el alias Cyberleek sigue sin ser capturada a pesar de la intensa busqueda.",
+    "enlace": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+    "imagen": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+    "fuente": "PC Gamer",
+    "idioma": "en",
+    "fecha": "2027-01-02T00:31:12+00:00"
+  },
+  {
     "titulo": "Todo lo que sabemos de Project Helix, la nueva Xbox: fecha de lanzamiento, precio, especificaciones, juegos...",
     "resumen": "Microsoft prepara Project Helix, su nueva consola cuyo lanzamiento se prevé para 2028. El hardware busca romper la barrera entre consola y PC.",
     "enlace": "https://vandal.elespanol.com/noticia/2027001003/todo-lo-que-sabemos-de-project-helix-la-nueva-xbox-fecha-de-lanzamiento-precio-especificaciones-juegos/",
@@ -259,14 +268,5 @@
     "fuente": "Hobby Consolas",
     "idioma": "es",
     "fecha": "2026-12-31T14:31:21+00:00"
-  },
-  {
-    "titulo": "39 años después, este roguelike que influyó a Diablo se sigue actualizando y alcanza la versión 5.0.1",
-    "resumen": "El clásico roguelike NetHack, lanzado en 1987 y clave para el género, se actualiza a la versión 5.0.1 con más de 200 correcciones para múltiples plataformas.",
-    "enlace": "https://www.vidaextra.com/rpg/39-anos-despues-este-roguelike-que-influyo-a-diablo-se-sigue-actualizando-alcanza-version-5-0-1",
-    "imagen": "https://i.blogs.es/2c916a/enhance_sjq2cn2bv6ytcvqcin94uk-840-80/1024_2000.jpeg",
-    "fuente": "VidaExtra",
-    "idioma": "es",
-    "fecha": "2026-12-31T13:31:21+00:00"
   }
 ]

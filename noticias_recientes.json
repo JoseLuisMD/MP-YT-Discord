@@ -1,11 +1,5 @@
 [
   {
-    "titulo": "Descubren que un popular mod de taxi para World of Warcraft favorecía a donantes de dinero real",
-    "resumen": "El popular mod Wuber para World of Warcraft manipulaba su código para dar prioridad en las reservas a los usuarios que donaban dinero real a los desarrolladores.",
-    "enlace": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-    "fecha": "2026-12-30T23:31:16+00:00"
-  },
-  {
     "titulo": "Los juegos adicionales del año 2026 para Jeremy",
     "resumen": "El autor repasa sus juegos destacados de 2026 tras un año centrado en guías y títulos clásicos como Final Fantasy XII.",
     "enlace": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
@@ -256,5 +250,11 @@
     "resumen": "Microsoft prepara Project Helix, su nueva consola cuyo lanzamiento se prevé para 2028. El hardware busca romper la barrera entre consola y PC.",
     "enlace": "https://vandal.elespanol.com/noticia/2027001003/todo-lo-que-sabemos-de-project-helix-la-nueva-xbox-fecha-de-lanzamiento-precio-especificaciones-juegos/",
     "fecha": "2027-01-01T23:35:49+00:00"
+  },
+  {
+    "titulo": "¿Tiene ya el sector del videojuego su propio D.B. Cooper? La persecucion a Cyberleek",
+    "resumen": "Han pasado cuatro meses desde las filtraciones masivas de Grand Theft Auto 6 y la persona tras el alias Cyberleek sigue sin ser capturada a pesar de la intensa busqueda.",
+    "enlace": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+    "fecha": "2027-01-02T00:31:12+00:00"
   }
 ]
